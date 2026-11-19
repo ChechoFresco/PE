@@ -9,3 +9,5 @@ venv/
 Selenium_env/
 .DS_Store
 static/.DS_Store
+PE copy/
+_backups/

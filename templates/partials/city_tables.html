@@ -3,12 +3,18 @@
 
 <div class="city-wrapper texture">
 
-    <!-- City caption and topic list wrapper -->
+    <!-- Agenda-sheet masthead -->
     <div class="city-info">
+        <div class="agenda-sheet-overline">City of</div>
         <div class="cityCaption">{{ _city }}</div>
 
         {% if _data.agendas %}
             {% set latest_agenda = _data.agendas[0] %}
+
+            <div class="agenda-sheet-meeting">
+                {{ latest_agenda.MeetingType or 'City Council' }} Meeting
+                <span>{{ latest_agenda.Date|aTime }}</span>
+            </div>
 
             <div class="city-source-link">
                 <a
@@ -26,9 +32,9 @@
         {% endif %}
     </div>
 
-    <!-- Table wrapper -->
-    <div class="table-responsive">
-        <table class="table1"
+    <!-- Agenda-sheet rows -->
+    <div class="table-responsive agenda-sheet-responsive">
+        <table class="table1 agenda-sheet-table"
                 data-toggle="table"
                 data-pagination="true"
                 data-search="true"
@@ -52,31 +58,56 @@
                 </tr>
             </thead>
             <tbody>
-                {% for agenda in _data.agendas %}
+                {% for agenda in _data.agendas|sort(attribute='SortOrder') %}
                 <tr>
                     <!-- Hidden values for sorting -->
-                    <td class="none">{{ agenda.Date|aTime }}</td>
-                    <td class="none">{{ agenda.ItemType }}</td>
-                    <td class="none">{{ agenda.Num }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.Date|aTime }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.ItemType }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.Num }}</td>
 
-                    <!-- Visible columns -->
+                    <!-- Visible agenda item -->
                     <td class="description">
-                        {{ agenda.Description }}
-                    </td>
-                    <td class="infoLocation">
-                        <i class="bi bi-calendar"></i>{{ agenda.Date|aTime }}
-                        <i class="bi bi-briefcase"></i>{{ agenda.ItemType }}
-                        <span class="bi">#</span>
-                        <a href="{{ url_for('agenda_item', item_id=agenda.ID) }}">
-                            {{ agenda.Num }}
-                        </a>
+                        <div class="agenda-sheet-entry">
+                            {% set extra_lines = agenda.DescriptionLines[3:] %}
+                            {% if extra_lines %}
+                            <details class="agenda-sheet-details">
+                                <summary>
+                                    <span class="agenda-sheet-preview">
+                                        {% for line in agenda.DescriptionLines[:3] %}
+                                        <span>{{ line }}</span>
+                                        {% endfor %}
+                                    </span>
+                                    <span class="agenda-sheet-toggle" aria-hidden="true">+</span>
+                                </summary>
+                                <div class="agenda-sheet-more">
+                                    {% for line in extra_lines %}
+                                    <p>{{ line }}</p>
+                                    {% endfor %}
+                                </div>
+                            </details>
+                            {% else %}
+                            <div class="agenda-sheet-static">
+                                <span class="agenda-sheet-preview">
+                                    {% for line in agenda.DescriptionLines[:3] %}
+                                    <span>{{ line }}</span>
+                                    {% endfor %}
+                                </span>
+                            </div>
+                            {% endif %}
+                            <div class="agenda-sheet-meta">
+                                <span>{{ agenda.Date|aTime }}</span>
+                                <a href="{{ url_for('agenda_item', item_id=agenda.ID) }}">
+                                    {{ agenda.ItemType or 'Item' }} #{{ agenda.Num }}
+                                </a>
+                            </div>
+                        </div>
                     </td>
 
                     <!-- Other hidden metadata -->
-                    <td class="none">{{ agenda.County }}</td>
-                    <td class="none">{{ agenda.City }}</td>
-                    <td class="none">{{ agenda.MeetingType }}</td>
-                    <td class="none">{{ agenda._id }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.County }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.City }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda.MeetingType }}</td>
+                    <td class="agenda-sheet-hidden">{{ agenda._id }}</td>
                 </tr>
                 {% endfor %}
             </tbody>

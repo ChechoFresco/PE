@@ -39,51 +39,91 @@
             </div>
         </div>
 
-        <!-- ===== CHARTS + MAP ===== -->
-        {% if folium_map %}
-        <div class="row g-0" id="chartBox">
-
-            <!-- LEFT: Folium Map -->
-            <div id="foliumMapContainer">
-                {{ folium_map | safe }}
-            </div>
-
-            <!-- RIGHT: Stats / Cards -->
-            <div id="statsCards">
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">Selected Issue</h5>
-                        <p class="card-text">{{ chosen|replace('"', '')}}</p>
-                    </div>
+        <!-- ===== THIS WEEK'S CITYBYTES TOPIC RADAR ===== -->
+        {% if weekly_stories %}
+        <section class="citybytes-radar">
+            <div class="radar-header">
+                <div class="radar-heading">
+                    <h2>What is moving in local government</h2>
+                    <p>CityBytes across this week’s city council agendas.</p>
                 </div>
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">Items this week</h5>
-                        <p class="card-text">{{ num_agenda_items }}</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">Cities in Action</h5>
-                        <p class="card-text">{{ num_cities }}</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="card-body">
-                        <h5 class="card-title">Explore Other Issues?</h5>
-                        <form id="mapSearchForm" method="POST">
-                            {{ form.csrf_token }}
-                            {% from "_formhelpers.html" import render_field %}
-                            <div class="search-bar-wrapper">
-                                {{ render_field(form.chartSearch) }}
-                                <button type="submit" id="mapSearchButton">Search</button>
-                            </div>
-                        </form>
-                    </div>
+                <div class="radar-stats" aria-label="Weekly story totals">
+                    <div><strong>{{ weekly_stories|length }}</strong><span>CityBytes</span></div>
+                    <div><strong>{{ story_cities }}</strong><span>Cities</span></div>
                 </div>
             </div>
 
-        </div>
+            {% set lead = weekly_stories[0] %}
+            <div class="radar-lead-grid">
+                <a class="radar-lead" href="{{ url_for('agenda_item', item_id=lead.id) }}">
+                    <div class="radar-lead-label">Lead CityByte · {{ lead.city }}</div>
+                    <h3>{{ lead.title }}</h3>
+                    <p>{{ lead.dek }}</p>
+                    {% set lead_history = lead.get('history', []) %}
+                    {% if lead_history %}
+                    <div class="radar-history">
+                        <span class="radar-history-label">Earlier in {{ lead.city }}</span>
+                        {% for prior in lead_history[:2] %}
+                        <span>{{ prior.prior_date|aTime }} · {{ prior.relation }}</span>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </a>
+                <aside class="radar-guide">
+                    <h3>Topic threads</h3>
+                    {% for group in topic_groups[:5] %}
+                    <div class="radar-guide-row">
+                        <span>{{ group.label }}</span>
+                        <strong>{{ group.stories|length }}</strong>
+                    </div>
+                    {% endfor %}
+                </aside>
+            </div>
+
+            <div class="radar-topic-grid">
+                {% for group in topic_groups %}
+                <section class="radar-topic radar-topic-{{ loop.index0 % 4 }}">
+                    <header>
+                        <div>
+                            <h3>{{ group.label }}</h3>
+                            <p>{{ group.blurb }}</p>
+                        </div>
+                        <span class="radar-count">{{ group.stories|length }}</span>
+                    </header>
+                    {% for story in group.stories[:3] %}
+                    {% set story_history = story.get('history', []) %}
+                    <a class="radar-story" href="{{ url_for('agenda_item', item_id=story.id) }}">
+                        <div class="radar-story-location">{{ story.city }} · {{ story.date|aTime }}</div>
+                        <div class="radar-story-title">{{ story.title }}</div>
+                        <div class="radar-story-dek">{{ story.dek }}</div>
+                        {% if story_history %}
+                        <div class="radar-story-history">{{ story_history|length }} prior agenda item{{ '' if story_history|length == 1 else 's' }}</div>
+                        {% endif %}
+                    </a>
+                    {% endfor %}
+                    {% if group.stories|length > 3 %}
+                    <details class="radar-more">
+                        <summary>See {{ group.stories|length - 3 }} more</summary>
+                        {% for story in group.stories[3:] %}
+                        <a class="radar-more-link" href="{{ url_for('agenda_item', item_id=story.id) }}">
+                            <span>{{ story.city }}</span>{{ story.title }}
+                        </a>
+                        {% endfor %}
+                    </details>
+                    {% endif %}
+                </section>
+                {% endfor %}
+            </div>
+        </section>
+        {% else %}
+        <section class="citybytes-radar">
+            <div class="radar-header">
+                <div class="radar-heading">
+                    <h2>What is moving in local government</h2>
+                    <p>No CityBytes have been published yet.</p>
+                </div>
+            </div>
+        </section>
         {% endif %}
 
     </div>

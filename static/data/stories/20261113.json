@@ -1,0 +1,1828 @@
+{
+  "week": "20261113",
+  "count": 45,
+  "stories": [
+    {
+      "id": "6af7b58f14adc822fa72abdb",
+      "title": "South El Monte weighs extending substance use treatment facility moratorium",
+      "dek": "Council considers extending the citywide moratorium on new and expanded substance use disorder treatment facilities by 10 months and 15 days while zoning and development standards are reviewed.",
+      "city": "South El Monte",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "C",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "drug",
+        "moratorium",
+        "ordinance",
+        "safety",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abdb",
+      "description": "9.c. AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL\nMONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING THE\nESTABLISHMENT, APPROVAL, AND EXPANSION OF SUBSTANCE\nUSE DISORDER TREATMENT FACILITIES WITHIN CITY LIMITS FOR\nAN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS\nPURSUANT TO GOVERNMENT CODE SECTION 65858\nThe proposed interim urgency ordinance would extend the existing 45-day\nmoratorium on the establishment, approval, and expansion of Substance\nUse Disorder Treatment Facilities for an additional ten (10) months and\nfifteen (15) days while the City continues to evaluate appropriate land use\nclassifications, zoning regulations, and development standards. Staff has\nconducted additional research regarding applicable State and federal, and\ninitiated coordination with public safety agencies and other relevant service\nproviders. This review has identified additional land use and regulatory\nconsiderations requiring further evaluation before the City determines\nwhether amendments to its zoning regulations and objective development\nstandards are necessary. The extension would provide additional time for\nthe City to provide development standards that address potential public\nhealth and safety impacts.\nRECOMMENDED ACTION: Staff recommends City Council:\n1. Determine that Urgency Ordinance No. 1303-U is categorically exempt\nfrom the California Environmental Quality Act (CEQA) pursuant to State\nCEQA Guidelines Section 15061 (b)(3) (Common Sense Exemption);\nand\n2. Introduce by title only, and waive further reading of, Urgency Ordinance\nNo. 1303-U extending Interim Urgency Ordinance No. 1298-U and the\ntemporary citywide moratorium on the establishment, approval, and\nexpansion of Substance Use Disorder Treatment Facilities within City\nlimits, subject to the terms and exemptions contained in the Ordinance,\nfor an additional ten (10) months and fifteen (15) days.",
+      "grade": 3,
+      "model_score": 0.9932,
+      "history": [
+        {
+          "prior_id": "6ac438f44fee833ae5f9f415",
+          "prior_date": "20261006",
+          "prior_item_num": "C",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM ON THE ESTABLISHMENT, APPROVAL, AND EXPANSION OF SUBSTANCE USE DISORDER TREATMENT FACILITIES WITHIN CITY LIMITS PURSUANT TO GOVERNMENT CODE SECTION 65858",
+          "relation": "same matter",
+          "text_similarity": 0.794,
+          "shared_topics": [
+            "drug",
+            "moratorium"
+          ],
+          "shared_references": [
+            "ordinance:1298-u"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ac438f44fee833ae5f9f415"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e0",
+          "prior_date": "20261020",
+          "prior_item_num": "A",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE, CALIFORNIA, CONTINUING A TEMPORARY CITYWIDE MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW DATA CENTER LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT",
+          "relation": "likely follow-up",
+          "text_similarity": 0.528,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e0"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e2",
+          "prior_date": "20261020",
+          "prior_item_num": "B",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW BATTERY ENERGY STORAGE SYSTEM LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT TO",
+          "relation": "likely follow-up",
+          "text_similarity": 0.526,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e2"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abd9",
+      "title": "South El Monte weighs extending data center moratorium",
+      "dek": "Council considers adding 10 months and 15 days to the citywide pause on new data center applications while it studies zoning, energy, water, noise and safety impacts.",
+      "city": "South El Monte",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "A",
+      "status": "scheduled",
+      "topics": [
+        "data",
+        "moratorium",
+        "ordinance",
+        "public hearing",
+        "safety",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abd9",
+      "description": "9.a. AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL\nMONTE, CALIFORNIA, CONTINUING A TEMPORARY CITYWIDE\nMORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF\nNEW DATA CENTER LAND USE APPLICATIONS FOR AN ADDITIONAL\nTEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT TO\nGOVERNMENT CODE SECTION 65858\nThe proposed interim urgency ordinance would extend the existing 45-day\nmoratorium on the approval and acceptance of new Data Center land use\napplications for an additional ten (10) months and fifteen (15) days while\nthe City continues to evaluate appropriate land use classifications, zoning\nregulations, and development standards. The extension would provide\nadditional time for the City to address potential impacts associated with\nData Center development, including intensive energy and water demands,\ninfrastructure capacity limitations, noise, air quality, and public health and\nsafety concerns.\nPublic Hearings Items 9.a. (Recommendation) and 9.b. next page.\nPUBLIC HEARINGS (CONTINUED)\nItem 9.a.\nRECOMMENDED ACTION: Staff recommends the City Council:\n1. Determine that Urgency Ordinance No. 1301-U is categorically exempt\nfrom the California Environmental Quality Act (CEQA) pursuant to State\nCEQA Guidelines Section 15061 (b)(3) (Common Sense Exemption);\nand,\n2. Introduce by title only, and waive further reading of, Urgency Ordinance\nNo. 1301-U extending Interim Urgency Ordinance No. 1299-U and the\ntemporary citywide moratorium on the approval and acceptance of new\nData Center land use applications for an additional ten (10) months and\nfifteen (15) days.",
+      "grade": 3,
+      "model_score": 0.9856,
+      "history": [
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e0",
+          "prior_date": "20261020",
+          "prior_item_num": "A",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE, CALIFORNIA, CONTINUING A TEMPORARY CITYWIDE MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW DATA CENTER LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT",
+          "relation": "same matter",
+          "text_similarity": 0.965,
+          "shared_topics": [
+            "data",
+            "moratorium"
+          ],
+          "shared_references": [
+            "ordinance:1299-u",
+            "ordinance:1301-u"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e0"
+        },
+        {
+          "prior_id": "6ac438f44fee833ae5f9f414",
+          "prior_date": "20261006",
+          "prior_item_num": "D",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW DATA CENTER LAND USE APPLICATIONS PURSUANT TO GOVERNMENT CODE SECTION 65858 The proposed interim urgency ordinance would estab",
+          "relation": "same matter",
+          "text_similarity": 0.64,
+          "shared_topics": [
+            "data",
+            "moratorium"
+          ],
+          "shared_references": [
+            "ordinance:1299-u"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ac438f44fee833ae5f9f414"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e2",
+          "prior_date": "20261020",
+          "prior_item_num": "B",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW BATTERY ENERGY STORAGE SYSTEM LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT TO",
+          "relation": "likely follow-up",
+          "text_similarity": 0.707,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e2"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abda",
+      "title": "South El Monte weighs extending battery storage moratorium",
+      "dek": "Council to consider extending the citywide pause on new battery energy storage applications by 10 months and 15 days while zoning rules and safety concerns are evaluated.",
+      "city": "South El Monte",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "B",
+      "status": "scheduled",
+      "topics": [
+        "emergency",
+        "lease",
+        "moratorium",
+        "ordinance",
+        "public hearing",
+        "safety",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abda",
+      "description": "9.b. AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL\nMONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING\nAPPROVAL AND ACCEPTANCE OF NEW BATTERY ENERGY\nSTORAGE SYSTEM LAND USE APPLICATIONS FOR AN ADDITIONAL\nTEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT TO\nGOVERNMENT CODE SECTION 65858\nThe proposed interim urgency ordinance would extend the existing 45-day\nmoratorium on the approval and acceptance of new Battery Energy Storage\nSystem (“BESS”) land use applications for an additional ten (10) months\nand fifteen (15) days while the City continues to evaluate appropriate land\nuse classifications, zoning regulations, and development standards. The\nextension would provide additional time for the City to address potential\nimpacts associated with BESS development, including fire and explosion\nhazards, hazardous material releases, emergency response challenges,\ninfrastructure requirements, and public health and safety concerns.\nRECOMMENDED ACTION: Staff recommends the City Council:\n1. Determine that Urgency Ordinance No. 1302-U is categorically exempt\nfrom the California Environmental Quality Act (CEQA) pursuant to State\nCEQA Guidelines Section 15061 (b)(3) (Common Sense Exemption);\nand\n2. Introduce by title only, and waive further reading of, Urgency Ordinance\nNo. 1302-U extending Interim Urgency Ordinance No. 1300-U and the\ntemporary citywide moratorium on the approval and acceptance of new\nBattery Energy Storage System land use applications for an additional\nten (10) months and fifteen (15) days.\nPUBLIC HEARINGS (CONTINUED)",
+      "grade": 3,
+      "model_score": 0.9812,
+      "history": [
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e2",
+          "prior_date": "20261020",
+          "prior_item_num": "B",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW BATTERY ENERGY STORAGE SYSTEM LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT TO",
+          "relation": "same matter",
+          "text_similarity": 0.991,
+          "shared_topics": [
+            "emergency",
+            "moratorium"
+          ],
+          "shared_references": [
+            "ordinance:1300-u",
+            "ordinance:1302-u"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e2"
+        },
+        {
+          "prior_id": "6ac438f44fee833ae5f9f413",
+          "prior_date": "20261006",
+          "prior_item_num": "E",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE IMPOSING A TEMPORARY MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW BATTERY ENERGY STORAGE SYSTEM LAND USE APPLICATIONS PURSUANT TO GOVERNMENT CODE SECTION 65858 The proposed interim urgency ord",
+          "relation": "same matter",
+          "text_similarity": 0.701,
+          "shared_topics": [
+            "emergency",
+            "moratorium"
+          ],
+          "shared_references": [
+            "ordinance:1300-u"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ac438f44fee833ae5f9f413"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38e0",
+          "prior_date": "20261020",
+          "prior_item_num": "A",
+          "prior_title": "AN INTERIM URGENCY ORDINANCE OF THE CITY OF SOUTH EL MONTE, CALIFORNIA, CONTINUING A TEMPORARY CITYWIDE MORATORIUM PROHIBITING APPROVAL AND ACCEPTANCE OF NEW DATA CENTER LAND USE APPLICATIONS FOR AN ADDITIONAL TEN (10) MONTHS AND FIFTEEN (15) DAYS PURSUANT",
+          "relation": "likely follow-up",
+          "text_similarity": 0.727,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38e0"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6afb8bd314adc822fa72ac45",
+      "title": "Tustin weighs 45-day moratorium on new massage establishments",
+      "dek": "Council to vote on an urgency ordinance pausing new and expanded massage establishments while staff updates city codes, citing enforcement findings of recurring violations.",
+      "city": "Tustin",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "8",
+      "status": "scheduled",
+      "topics": [
+        "enforcement",
+        "moratorium",
+        "notice",
+        "ordinance",
+        "permit",
+        "public hearing",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6afb8bd314adc822fa72ac45",
+      "description": "8. TEMPORARY MORATORIUM ON NEW MASSAGE ESTABLISHMENTS There are currently 59\nlicensed massage establishments in the City of Tustin, an average of 5.29 establishments per square\nmile across the City’s 11.16 square miles. The City’s massage regulations were last comprehensively\nupdated in 2015. Recent enforcement operations conducted in cooperation with the California\nEmployment Development Department and the California Department of Industrial Relations found\nrecurring labor, workers’ compensation, certification, facility, and illicit activity violations. California\nGovernment Code Section 65858 authorizes the City Council to adopt an interim urgency ordinance\nprohibiting uses that may conflict with a zoning proposal the City is studying. Staff recommends that the\nCity Council adopt an urgency ordinance establishing a 45-day temporary moratorium on new and\nexpanded massage establishments while staff studies and prepares updates to the Tustin City Code\nand Zoning Code.\nRecommendation: That the City Council:\n1. Adopt Urgency Ordinance No. 1590 by a four-fifths (4/5) vote pursuant to Government Code\nSections 65858(a) and 36937, establishing a 45-day temporary moratorium on new massage\nestablishments and the expansion or relocation of existing massage establishments; and\n2. Direct staff to return with the required written report prior to the expiration of the moratorium and, if\nadditional time is needed to complete the code update, a recommendation to extend the\nmoratorium following a noticed public hearing. ORDINANCE NO. 1590 AN URGENCY\nORDINANCE OF THE CITY COUNCIL OF THE CITY OF TUSTIN, CALIFORNIA, ESTABLISHING\nA TEMPORARY MORATORIUM ON THE APPROVAL OF NEW MASSAGE ESTABLISHMENTS\nAND THE EXPANSION OR RELOCATION OF EXISTING MASSAGE ESTABLISHMENTS (4/5THS\nVOTE REQUIRED) Fiscal Impact: There is no fiscal impact. Existing permitted massage\nestablishments may continue to apply for and pay fees for annual permit and business license\nrenewals during the moratorium. The regulatory review will be completed using existing budgeted\nstaff resources.",
+      "grade": 3,
+      "model_score": 0.9793,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6afb8bd314adc822fa72aca8",
+      "title": "Aliso Viejo weighs ADU code amendment",
+      "dek": "Council to introduce a first reading amending the municipal code section on accessory and junior accessory dwelling units, a change statutorily exempt from CEQA.",
+      "city": "Aliso Viejo",
+      "county": "Orange County",
+      "edition": "South Orange County",
+      "meeting_type": "City Council",
+      "date": "20261118",
+      "item_num": "1",
+      "status": "scheduled",
+      "topics": [
+        "accessory dwelling",
+        "amendment",
+        "ordinance",
+        "presentation"
+      ],
+      "source_url": "https://www.policyedge.net/item/6afb8bd314adc822fa72aca8",
+      "description": "5.1 ORDINANCE AMENDING SECTION 15.14.080 OF THE ALISO VIEJO\nMUNICIPAL CODE RELATING TO ACCESSORY DWELLING UNITS AND\nJUNIOR ACCESSORY DWELLING UNITS\nRecommended Action: Introduce for first reading Ordinance No. 2026-XXX\nentitled: AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF ALISO\nVIEJO, CALIFORNIA, AMENDING SECTION 15.14.080 OF THE ALISO VIEJO\nMUNICIPAL CODE RELATING TO ACCESSORY DWELLING UNITS AND\nJUNIOR ACCESSORY DWELLING UNITS AND FINDING THE ACTION TO BE\nSTATUTORILY EXEMPT FROM CEQA UNDER PUBLIC RESOURCES CODE\n§21080.17\nStaff Report\nAttachment 1 - Ordinance\nAttachment 2 - Presentation",
+      "grade": 3,
+      "model_score": 0.978,
+      "history": [
+        {
+          "prior_id": "6ac4377f878302ed9bef5ebf",
+          "prior_date": "20260121",
+          "prior_item_num": "1",
+          "prior_title": "5.1 CONSIDERATION OF AN ORDINANCE AMENDING SECTION 15.14.080 REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS AND DETERMINE THE ORDINANCES TO BE EXEMPT FROM CEQA UNDER PUBLIC RESOURCES CODE § 21080.17",
+          "relation": "likely follow-up",
+          "text_similarity": 0.79,
+          "shared_topics": [
+            "accessory dwelling"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac4377f878302ed9bef5ebf"
+        },
+        {
+          "prior_id": "63d462f0554d2b0baee35d94",
+          "prior_date": "20230201",
+          "prior_item_num": "1",
+          "prior_title": "5.1. ORDINANCE AMENDING SECTION 15.14.080 OF THE ALISO VIEJO MUNICIPAL CODE REGARDING ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS AND DETERMINING THE ORDINANCE TO BE EXEMPT FROM CEQA 3",
+          "relation": "likely follow-up",
+          "text_similarity": 0.756,
+          "shared_topics": [
+            "accessory dwelling"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/63d462f0554d2b0baee35d94"
+        },
+        {
+          "prior_id": "66e4d96ab2eb0f83645e1a8b",
+          "prior_date": "20240918",
+          "prior_item_num": "3",
+          "prior_title": "4.3 SECOND READING AND ADOPTION OF AN ORDINANCE AMENDING SECTION 15.14.080 PERTAINING TO ACCESSORY DWELLING UNITS AND JUNIOR ACCESSORY DWELLING UNITS",
+          "relation": "likely follow-up",
+          "text_similarity": 0.749,
+          "shared_topics": [
+            "accessory dwelling"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/66e4d96ab2eb0f83645e1a8b"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab57",
+      "title": "Long Beach weighs suspending job order limit for storm emergency projects",
+      "dek": "Council considers an urgency ordinance to temporarily lift the single job order project limit for work tied to the Hurricane Marie emergency and anticipated El Niño conditions.",
+      "city": "Long Beach",
+      "county": "LA County",
+      "edition": "Long Beach",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "33",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "el nino",
+        "emergency",
+        "ordinance",
+        "proclamation",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab57",
+      "description": "33. 26-56668 Recommendation to declare ordinance amending and restating Section 2.84.170\nof the Long Beach Municipal Code to temporarily suspend the single job order\nproject limit for projects necessary to address the proclaimed local emergency\narising from Hurricane Marie and the anticipated El Niño conditions during the\n2026-2027 storm season; read the first time and laid over to the next regular\nmeeting of the City Council for final reading; declaring the urgency thereof; and,\ndeclare this ordinance shall take effect immediately. (Citywide)\nOffice or Department: Public Works\nSuggested Action: Approve recommendation.",
+      "grade": 3,
+      "model_score": 0.9721,
+      "history": [
+        {
+          "prior_id": "6ac438f44fee833ae5f9f3e9",
+          "prior_date": "20261006",
+          "prior_item_num": "23",
+          "prior_title": "26-56317 Recommendation to continue the local emergency proclaimed in response to impacts from Hurricane Marie and the imminent and proximate threat to the safety of persons and property within the City of Long Beach (City) associated with the",
+          "relation": "likely follow-up",
+          "text_similarity": 0.214,
+          "shared_topics": [
+            "el nino",
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac438f44fee833ae5f9f3e9"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af3890",
+          "prior_date": "20261020",
+          "prior_item_num": "15",
+          "prior_title": "26-56404 Recommendation to continue the local emergency proclaimed in response to damage sustained from Hurricane Marie and the imminent and proximate threat to the safety of persons and property within the City of Long Beach (City) associated",
+          "relation": "likely follow-up",
+          "text_similarity": 0.199,
+          "shared_topics": [
+            "el nino",
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af3890"
+        },
+        {
+          "prior_id": "63dda69c3e6b6cf8a7f477e3",
+          "prior_date": "20230207",
+          "prior_item_num": "28",
+          "prior_title": "23-0084             Recommendation to declare ordinance amending the Long Beach Municipal Code by adding Section 2.84.170, to temporarily suspend certain provisions of Chapter 2.84 during the proclaimed local emergency caused by homelessness; declaring the urg",
+          "relation": "related topic",
+          "text_similarity": 0.337,
+          "shared_topics": [
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/63dda69c3e6b6cf8a7f477e3"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa79",
+      "title": "Carson to issue 10-day report on carwash moratorium",
+      "dek": "Council will consider issuing the required report on the interim urgency ordinance imposing a temporary moratorium on new or expanded carwashes while permanent zoning rules are developed.",
+      "city": "Carson",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "16",
+      "status": "scheduled",
+      "topics": [
+        "moratorium",
+        "ordinance",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa79",
+      "description": "16. CONSIDER ISSUING THE 10-DAY REPORT PURSUANT TO GOVERNMENT CODE SECTION 65858(d)\nREGARDING INTERIM URGENCY ORDINANCE NO. 26-2601U, WHICH ESTABLISHED A TEN MONTH AND\nFIFTEEN DAY TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF CARWASHES\nWITHIN CITY LIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOPTION OF PERMANENT\nZONING REGULATIONS FOR SUCH USES WITHIN THE CITY OF CARSON (CITY COUNCIL)\nRECOMMENDED ACTION\n— 1. ISSUE the 10-Day Report on Interim Urgency Ordinance No. 26-2601U",
+      "grade": 3,
+      "model_score": 0.9649,
+      "history": [
+        {
+          "prior_id": "6ac43784878302ed9bef73a9",
+          "prior_date": "20260303",
+          "prior_item_num": "17",
+          "prior_title": "\"17. PUBLIC HEARING TO CONSIDER ADOPTION OF AN INTERIM URGENCY ORDINANCE NO. 26-2604U EXTENDING A TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF RESTAURANT DRIVE-THROUGH OPERATIONS WITHIN CITY LIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOP",
+          "relation": "likely follow-up",
+          "text_similarity": 0.455,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac43784878302ed9bef73a9"
+        },
+        {
+          "prior_id": "6ac4377e878302ed9bef5664",
+          "prior_date": "20260106",
+          "prior_item_num": "36",
+          "prior_title": "\"36. PUBLIC HEARING TO CONSIDER ADOPTION OF AN INTERIM URGENCY ORDINANCE EXTENDING A TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF CAR WASHES WITHIN CITY LIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOPTION OF PERMANENT ZONING",
+          "relation": "likely follow-up",
+          "text_similarity": 0.45,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac4377e878302ed9bef5664"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6afb8bd314adc822fa72ae68",
+      "title": "Norwalk to adopt zoning amendment on ADUs and special needs housing",
+      "dek": "The council is set to adopt Ordinance No. 26-1770, amending Title 17 zoning rules for accessory dwelling units, low barrier navigation centers, and special needs housing.",
+      "city": "Norwalk",
+      "county": "LA County",
+      "edition": "Gateway / Southeast LA",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "5",
+      "status": "scheduled",
+      "topics": [
+        "accessory dwelling",
+        "amendment",
+        "housing",
+        "ordinance"
+      ],
+      "source_url": "https://www.policyedge.net/item/6afb8bd314adc822fa72ae68",
+      "description": "5. ORDINANCE NO. 26-1770 - ZONING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17\n(ZONING) OF THE NORWALK MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK\nMUNICIPAL CODE (NMC) AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER\nNAVIGATION CENTERS, AND SPECIAL NEEDS HOUSING\nStaff recommend City Council accept for second reading by title only and adopt Ordinance No. 26-1770,\nAN ORDINANCE OF THE CITY OF NORWALK ADOPTING ZONING TEXT AMENDMENT NO. 2026-04\nAMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO\nACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS\nHOUSING.",
+      "grade": 3,
+      "model_score": 0.9636,
+      "history": [
+        {
+          "prior_id": "6ae91ec8ec816ec273e03704",
+          "prior_date": "20261104",
+          "prior_item_num": "9",
+          "prior_title": "ORDINANCE NO. 26-1770 - ZONING TEXT AMENDMENT NO. 2026-04 AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE AMENDING TITLE 17 OF THE NORWALK MUNICIPAL CODE AS IT PERTAINS TO ACCESSORY DWELLING UNITS, LOW BARRIER NAVIGATION CENTERS, AND SPECIAL NEEDS HOU",
+          "relation": "same matter",
+          "text_similarity": 0.884,
+          "shared_topics": [
+            "accessory dwelling",
+            "housing"
+          ],
+          "shared_references": [
+            "ordinance:26-1770"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ae91ec8ec816ec273e03704"
+        },
+        {
+          "prior_id": "692e16f3e396ca59e01e448c",
+          "prior_date": "20251202",
+          "prior_item_num": "5",
+          "prior_title": "5. ORDINANCE NO. 25-1762 - ZONING TEXT AMENDMENT NO. 2025-01 - AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE UPDATING THE ACCESSORY DWELLING UNIT ORDINANCE AND VARIOUS OTHER SECTIONS RELATING TO RESIDENTIAL ZONING Staff recommends City Council accep",
+          "relation": "related topic",
+          "text_similarity": 0.369,
+          "shared_topics": [
+            "accessory dwelling"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/692e16f3e396ca59e01e448c"
+        },
+        {
+          "prior_id": "691bb0d627600e17b5914836",
+          "prior_date": "20251118",
+          "prior_item_num": "9",
+          "prior_title": "9. ORDINANCE NO. 25-1762 - ZONING TEXT AMENDMENT NO. 2025-01 - AMENDING TITLE 17 (ZONING) OF THE NORWALK MUNICIPAL CODE UPDATING THE ACCESSORY DWELLING UNIT ORDINANCE AND VARIOUS OTHER SECTIONS relating to RESIDENTIAL zoning Staff recommend City Council:",
+          "relation": "related topic",
+          "text_similarity": 0.315,
+          "shared_topics": [
+            "accessory dwelling"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/691bb0d627600e17b5914836"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abec",
+      "title": "South El Monte weighs local emergency proclamation for El Niño",
+      "dek": "Council will consider declaring a local emergency tied to the 2026-2027 El Niño, following the governor's statewide proclamation and state preparedness recommendations.",
+      "city": "South El Monte",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "F",
+      "status": "scheduled",
+      "topics": [
+        "el nino",
+        "emergency",
+        "proclamation",
+        "recognition"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abec",
+      "description": "7.f. CONSIDERATION AND APPROVAL OF PROCLAIMING A LOCAL\nEMERGENCY DUE TO THE DEVELOPING 2026-2027 EL NIÑO EVENT\nOn September 21, 2026, Governor Gavin Newsom proclaimed a statewide\nState of Emergency in anticipation of the 2026-2027 El Niño weather event,\nrecognizing the potential for severe storms, heavy rainfall, flooding, and\ndamage to public infrastructure. In response to the Governor's proclamation\nand the State's recommendations for early preparedness, the City of South\nEl Monte is taking proactive measures to protect its residents, businesses,\nand public facilities.\nRECOMMENDED ACTION: Staff recommends that the City Council\nconsider adopting a Proclamation of Local Emergency related to the 2026-\n2027 El Niño weather event, consistent with the Governor's statewide\nemergency proclamation and subject to confirmation that the City's local\nconditions meet the requirements of the California Emergency Services Act.\nConsent Calendar - City Council Item 7.g. next page.\nCONSENT CALENDAR (CONTINUED)",
+      "grade": 3,
+      "model_score": 0.9489,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa29",
+      "title": "Santa Ana to repeal short-term rental ordinance after court ruling",
+      "dek": "Council considers first reading of an ordinance repealing the city's short-term rental rules in response to a court ruling in Santa Ana Short-Term Rental Alliance v. City of Santa Ana.",
+      "city": "Santa Ana",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "37",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "ordinance",
+        "short term rental"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa29",
+      "description": "37. First Reading — Introduce an Ordinance (Ordinance Amendment No. 2026-05)\nRepealing Article XXI (Short-Term Rentals) of Chapter 8 (Buildings and Structures) of\nthe Santa Ana Municipal Code in response to a court ruling in Santa Ana Short-Term\nRental Alliance v. City of Santa Ana, Case No. 30-2024-01404861-CU-WM-CXC\nDepartment(s): Planning and Building Agency\nRecommended Action: Introduce for first reading an ordinance repealing Article XXI\nof Chapter 8 of the Santa Ana Municipal Code (SAMC):\nORDINANCE NO. NS-XXXX entitled AN ORDINANCE OF THE CITY COUNCIL OF\nTHE CITY OF SANTA ANA REPEALING ARTICLE XXI (SHORT-TERM RENTALS)\nOF CHAPTER 8 (BUILDINGS AND STRUCTURES) OF THE SANTA ANA\nMUNICIPAL CODE [includes determination that ordinance adoption is not subject to\nthe California Environmental Quality Act pursuant to Title 14 of the California Code of\nRegulations §§15060(c)(2), 15060(c)(3), and/or 15061(b)(3)]",
+      "grade": 3,
+      "model_score": 0.9466,
+      "history": [
+        {
+          "prior_id": "660761c72d6d4ad3ec13b54c",
+          "prior_date": "20240402",
+          "prior_item_num": "21",
+          "prior_title": "21. Approve Urgency Ordinance No. NS-XXXX of the City Council of the City of Santa Ana, adding Article XXI to Chapter 8 of the Santa Ana Municipal Code (SAMC) Prohibiting Short-Term Rentals (STRs) and for First Reading of an Ordinance Amending the SAMC Adding",
+          "relation": "same matter",
+          "text_similarity": 0.382,
+          "shared_topics": [
+            "short term rental"
+          ],
+          "shared_references": [
+            "ordinance:ns-xxxx"
+          ],
+          "source_url": "https://www.policyedge.net/item/660761c72d6d4ad3ec13b54c"
+        },
+        {
+          "prior_id": "6460255826bcb0a2c572b519",
+          "prior_date": "20230516",
+          "prior_item_num": "30",
+          "prior_title": "30. Ordinance Amendment No. 2023-01 Amending Article II.II of Chapter 2 (Sunshine Ordinance) of the Santa Ana Municipal Code Related to Noticing, Meeting Format, and Transparency Measures for Community Meetings for Certain Development Projects",
+          "relation": "same matter",
+          "text_similarity": 0.218,
+          "shared_topics": [],
+          "shared_references": [
+            "ordinance:ns-xxxx"
+          ],
+          "source_url": "https://www.policyedge.net/item/6460255826bcb0a2c572b519"
+        },
+        {
+          "prior_id": "6ac438f34fee833ae5f9f2e4",
+          "prior_date": "20261006",
+          "prior_item_num": "27",
+          "prior_title": "Adopt an Ordinance Establishing City Council Approval of Changes Affecting the City’s Drinking Water Quality Standards and Regulations Department(s): Public Works Agency",
+          "relation": "same matter",
+          "text_similarity": 0.196,
+          "shared_topics": [],
+          "shared_references": [
+            "ordinance:ns-xxxx"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ac438f34fee833ae5f9f2e4"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa02",
+      "title": "Lake Forest adopts e-bike impoundment ordinance",
+      "dek": "The council is set to adopt a second reading amending the municipal code on impoundment of electric bicycles and other motorized conveyances, with a CEQA exemption finding.",
+      "city": "Lake Forest",
+      "county": "Orange County",
+      "edition": "South Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "9",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "bicycle",
+        "ordinance"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa02",
+      "description": "9. LAKE FOREST MUNICIPAL CODE AMENDMENT RELATED TO\nIMPOUNDMENT OF ELECTRIC BICYCLES\nRECOMMENDED ACTION: Conduct second reading of and adopt an\nOrdinance entitled: AN ORDINANCE OF THE CITY COUNCIL OF THE\nCITY OF LAKE FOREST, CALIFORNIA, AMENDING CHAPTER 12.24 OF\nTITLE 12 OF THE LAKE FOREST MUNICIPAL CODE, RELATING TO THE\nIMPOUNDMENT OF ELECTRIC BICYCLES AND OTHER MOTORIZED\nCONVEYANCES, AND FINDING THE ORDINANCE NOT SUBJECT TO\nTHE CALIFORNIA ENVIRONMENTAL QUALITY ACT",
+      "grade": 3,
+      "model_score": 0.9458,
+      "history": [
+        {
+          "prior_id": "6ae51a71e88c5fe388caa3df",
+          "prior_date": "20261103",
+          "prior_item_num": "10",
+          "prior_title": "LAKE FOREST MUNICIPAL CODE AMENDMENT RELATED TO IMPOUNDMENT OF ELECTRIC BICYCLES",
+          "relation": "likely follow-up",
+          "text_similarity": 0.938,
+          "shared_topics": [
+            "bicycle"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ae51a71e88c5fe388caa3df"
+        },
+        {
+          "prior_id": "6ac4379b878302ed9befc044",
+          "prior_date": "20260818",
+          "prior_item_num": "9",
+          "prior_title": "\"9. LAKE FOREST MUNICIPAL CODE AMENDMENTS REGARDING ELECTRIC BICYCLES",
+          "relation": "likely follow-up",
+          "text_similarity": 0.52,
+          "shared_topics": [
+            "bicycle"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac4379b878302ed9befc044"
+        },
+        {
+          "prior_id": "6ac43799878302ed9befb583",
+          "prior_date": "20260721",
+          "prior_item_num": "18",
+          "prior_title": "\"18. LAKE FOREST MUNICIPAL CODE AMENDMENT REGARDING ELECTRIC BICYCLES",
+          "relation": "related topic",
+          "text_similarity": 0.444,
+          "shared_topics": [
+            "bicycle"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac43799878302ed9befb583"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abf4",
+      "title": "Lawndale introduces e-bike safety ordinance",
+      "dek": "Council weighs a new municipal code chapter creating an e-bike safety awareness program and rules on electric bicycle operation, with violations subject to administrative citations.",
+      "city": "Lawndale",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "14",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "bicycle",
+        "ordinance",
+        "safety"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abf4",
+      "description": "14. First Reading of an Ordinance Creating a New Chapter to the Lawndale Municipal Code Establishing an E-Bike\nSafety Program and Regulations\nDepartment: Municipal Services\n— Recommendation: that the City Council 1.) Approve these recommendations to create the Lawndale E-bike Safety\nAwareness Program; 2.) Introduce for first reading by title only Ordinance No. 1214-26, an ordinance amending Section\n10.20.010 (Definition) of Title 10 (Vehicles and Traffic) and adding Section 10.20.085 (Operation and Use of Electric\nBicycles) and Section 10.20.100 (Violations of Electric Bicycles) of the Lawndale Municipal Code related to\nelectric/motorized bicycles subject to administrative citations; and 3.) Schedule the second reading and adoption of\nOrdinance No. 1214-26 for the next meeting of the City Council.",
+      "grade": 3,
+      "model_score": 0.9456,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa74",
+      "title": "Carson weighs extending car wash moratorium",
+      "dek": "Council to consider a 12-month urgency extension of the temporary moratorium on new or expanded car washes while permanent zoning rules are reviewed and adopted.",
+      "city": "Carson",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "21",
+      "status": "scheduled",
+      "topics": [
+        "moratorium",
+        "ordinance",
+        "public hearing",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa74",
+      "description": "21. PUBLIC HEARING TO CONSIDER ADOPTION OF INTERIM URGENCY ORDINANCE NO. 26-2618U, EXTENDING\nTHE TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF CAR WASHES WITHIN CITY\nLIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOPTION OF PERMANENT ZONING\nREGULATIONS FOR SUCH USES FOR AN ADDITIONAL TWELVE MONTHS AND DECLARING THE URGENCY\nTHEREOF (CITY COUNCIL)\nRECOMMENDED ACTION\n— 1. OPEN the public hearing, TAKE public comments, and CLOSE the public hearing; and\n— 2. WAIVE further reading and ADOPT, by a four-fifths affirmative vote, Ordinance No. 26-2618U, “AN INTERIM\nURGENCY ORDINANCE OF THE CITY OF CARSON, CALIFORNIA, EXTENDING THE TEMPORARY MORATORIUM\nON THE ESTABLISHMENT OR EXPANSION OF CAR WASHES WITHIN CITY LIMITS DURING THE PENDENCY OF\nTHE CITY’S REVIEW AND ADOPTION OF PERMANENT ZONING REGULATIONS FOR SUCH USES FOR AN\nADDITIONAL TWELVE MONTHS AND DECLARING THE URGENCY THEREOF\"\nDISCUSSION (Items 22-23)",
+      "grade": 3,
+      "model_score": 0.9451,
+      "history": [
+        {
+          "prior_id": "6ac4377e878302ed9bef5664",
+          "prior_date": "20260106",
+          "prior_item_num": "36",
+          "prior_title": "\"36. PUBLIC HEARING TO CONSIDER ADOPTION OF AN INTERIM URGENCY ORDINANCE EXTENDING A TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF CAR WASHES WITHIN CITY LIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOPTION OF PERMANENT ZONING",
+          "relation": "likely follow-up",
+          "text_similarity": 0.765,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac4377e878302ed9bef5664"
+        },
+        {
+          "prior_id": "6ac43784878302ed9bef73a9",
+          "prior_date": "20260303",
+          "prior_item_num": "17",
+          "prior_title": "\"17. PUBLIC HEARING TO CONSIDER ADOPTION OF AN INTERIM URGENCY ORDINANCE NO. 26-2604U EXTENDING A TEMPORARY MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF RESTAURANT DRIVE-THROUGH OPERATIONS WITHIN CITY LIMITS DURING THE PENDENCY OF THE CITY’S REVIEW AND ADOP",
+          "relation": "likely follow-up",
+          "text_similarity": 0.642,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac43784878302ed9bef73a9"
+        },
+        {
+          "prior_id": "692e16f3e396ca59e01e435f",
+          "prior_date": "20251202",
+          "prior_item_num": "31",
+          "prior_title": "CONSIDER ADOPTION OF AN INTERIM URGENCY ORDINANCE ESTABLISHING A MORATORIUM ON THE ESTABLISHMENT OR EXPANSION OF CAR WASHES FOR A PERIOD OF 45 DAYS (CITY COUNCIL)",
+          "relation": "likely follow-up",
+          "text_similarity": 0.462,
+          "shared_topics": [
+            "moratorium"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/692e16f3e396ca59e01e435f"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab64",
+      "title": "Long Beach to continue Hurricane Marie emergency proclamation",
+      "dek": "Council weighs continuing the local emergency for Hurricane Marie damage and the 2026-2027 El Niño storm threat, with a 30-day review period for response and recovery efforts.",
+      "city": "Long Beach",
+      "county": "LA County",
+      "edition": "Long Beach",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "25",
+      "status": "scheduled",
+      "topics": [
+        "el nino",
+        "emergency",
+        "proclamation",
+        "safety"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab64",
+      "description": "25. 26-56672 Recommendation to continue the local emergency proclaimed in response to\ndamage sustained from Hurricane Marie and the imminent and proximate threat to\nthe safety of persons and property within the City of Long Beach (City) associated\nwith the developing 2026-2027 El Niño event and winter storm season, pursuant\nto Section 2.69.060 of the Long Beach Municipal Code (LBMC); and\nApprove maintaining a 30-day review period for the local emergency to support\ncontinued emergency response, recovery, preparedness, and mitigation efforts\nduring the 2026-2027 winter storm season. (Citywide)\nOffice or Department: Disaster Preparedness and Emergency\nCommunications\nSuggested Action: Approve recommendation.",
+      "grade": 3,
+      "model_score": 0.9435,
+      "history": [
+        {
+          "prior_id": "6ad2c1083a81869ee6af3890",
+          "prior_date": "20261020",
+          "prior_item_num": "15",
+          "prior_title": "26-56404 Recommendation to continue the local emergency proclaimed in response to damage sustained from Hurricane Marie and the imminent and proximate threat to the safety of persons and property within the City of Long Beach (City) associated",
+          "relation": "likely follow-up",
+          "text_similarity": 0.844,
+          "shared_topics": [
+            "el nino",
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af3890"
+        },
+        {
+          "prior_id": "6ac438f44fee833ae5f9f3e9",
+          "prior_date": "20261006",
+          "prior_item_num": "23",
+          "prior_title": "26-56317 Recommendation to continue the local emergency proclaimed in response to impacts from Hurricane Marie and the imminent and proximate threat to the safety of persons and property within the City of Long Beach (City) associated with the",
+          "relation": "likely follow-up",
+          "text_similarity": 0.73,
+          "shared_topics": [
+            "el nino",
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac438f44fee833ae5f9f3e9"
+        },
+        {
+          "prior_id": "675cd39f7c1f79013eca283d",
+          "prior_date": "20241217",
+          "prior_item_num": "12",
+          "prior_title": "24-55816   Recommendation to continue the local emergency regarding an outbreak of Tuberculosis (TB) pursuant to Section 2.69.060 of the Long Beach Municipal Code. (Citywide) Office or Department:    Health and Human Services Suggested Action:        Approve r",
+          "relation": "related topic",
+          "text_similarity": 0.232,
+          "shared_topics": [
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/675cd39f7c1f79013eca283d"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6afb8bd314adc822fa72ae37",
+      "title": "Inglewood weighs ordinance banning potable water on nonfunctional turf",
+      "dek": "Council will consider amending the city's water conservation and shortage program to prohibit irrigating nonfunctional turf with potable water.",
+      "city": "Inglewood",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "1",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "ordinance",
+        "regulating",
+        "water"
+      ],
+      "source_url": "https://www.policyedge.net/item/6afb8bd314adc822fa72ae37",
+      "description": "ORDINANCES\nO-1. CITY MANAGER’S OFFICE\nStaff report recommending the Mayor and Council Members introduce an ordinance adding\nArticle 5.2 to Chapter 8 of the Inglewood Municipal Code (IMC), regulating Commercial\nLow-Speed Vehicles (LSVs) and amending other relevant Municipal Code sections.\nRecommendation:\n1. Motion to waive further reading; and\n2. Introduce ordinance.\nDocuments:\nO-1.PDF\nO-2. HUMAN RESOURCES DEPARTMENT\nStaff report recommending the Mayor and Council Members introduce the Updated Salary\nOrdinance for Fiscal Year 2026-2027.\nRecommendation:\n1. Motion to waive further reading; and\n2. Introduce ordinance.\nDocuments:\nO-2.PDF\nO-3. PUBLIC WORKS DEPARTMENT\nStaff report recommending the Mayor and Council Members introduce an ordinance\namending Article 19, Chapter 10 of the Inglewood Municipal Code “Water Conservation and\nWater Supply Shortage Program” to include a ban on the irrigation of nonfunctional turf with\npotable water.\nRecommendation:\n1. Motion to waive further reading; and\n2. Introduce ordinance.\nDocuments:\nO-3.PDF",
+      "grade": 3,
+      "model_score": 0.9433,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abc9",
+      "title": "Baldwin Park weighs El Niño emergency proclamation",
+      "dek": "Council will consider adopting Resolution No. 2026-035, proclaiming a local emergency in anticipation of severe weather and flooding hazards from the 2026-2027 El Niño event.",
+      "city": "Baldwin Park",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "16",
+      "status": "scheduled",
+      "topics": [
+        "el nino",
+        "emergency",
+        "proclamation",
+        "resolution"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abc9",
+      "description": "16. Consideration of Approval and Adoption of Resolution No. 2026-035, Proclaiming the Existence\nof a Local Emergency from the 2026-2027 El Niño Event\nIt is recommended that the City Council adopt Resolution No. 20206-035 entitled, “A Resolution of\nthe City Council of the City of Baldwin Park Proclaiming the Existence of a Local Emergency in\nAnticipation of Severe Weather and Flooding Hazards from the 2026-2027 El Niño Event and\nRatifying State/Regional Directives”.",
+      "grade": 3,
+      "model_score": 0.9429,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa24",
+      "title": "Santa Ana sets second reading on bicycle and e-bike rules",
+      "dek": "Council to take final vote on an ordinance adding bicycle and electric bicycle regulations, impound authority, and penalties, following a 7-0 first reading.",
+      "city": "Santa Ana",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "34",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "bicycle",
+        "ordinance",
+        "police"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa24",
+      "description": "34. Second Reading of an Ordinance Amending Sections 36-7 and 36-41 of Chapter 36\n(Traffic) of the Santa Ana Municipal Code and adding Division 3 to Article 1 of\nChapter 36 Pertaining to Regulations Regarding the Operation of Bicycles Including\nElectric Bicycles; Authorizing Safekeeping, Removal, and Impounding in Certain\nCircumstances and Prescribing Penalties for Violation\nFirst reading at the October 20, 2026, City Council Meeting and approved by a vote of\n7-0.\nPublished in the OC Reporter on October 28, 2026.\nDepartment(s): Police Department\nRecommended Action:\n1. Conduct a second reading of ordinance amending Sections 36-7 and 36-41 of\nChapter 36 (Traffic) of the Santa Ana Municipal Code and adding Division 3 to\nArticle 1 of Chapter 36 Pertaining to Regulations Regarding the Operation of\nBicycles Including Electric Bicycles; Authorizing Safekeeping, Removal, and\nImpounding in Certain Circumstances and Prescribing Penalties for Violation.\nORDINANCE NO. NS-3105 entitled AN ORDINANCE OF THE CITY COUNCIL\nOF THE CITY OF SANTA ANA AMENDING CHAPTER 36 (TRAFFIC) OF THE\nSANTA ANA MUNICIPAL CODE, SPECIFICALLY SECTIONS 36-7\nREGARDING BICYCLES AND 36-41 REGARDING MISCELLANEOUS\nDRIVING MOVEMENTS AND ACTS PROHIBITED, ADDING DIVISION 3\nREGARDING REGULATIONS OF BICYCLES INCLUDING ELECTRIC\nBICYCLES, AUTHORIZING SAFEKEEPING, REMOVAL AND IMPOUNDING IN\nCERTAIN CIRCUMSTANCES, AND ESTABLISHING PENALTIES FOR\nVIOLATION\n2. Determine that, pursuant to the California Environmental Quality Act (CEQA) and\nthe CEQA Guidelines, the recommended action is exempt from further review\nunder state CEQA Guidelines Section 15060(c)(2), Section 15060(c)(3), and/or\nSection 15061(b)(3).",
+      "grade": 3,
+      "model_score": 0.923,
+      "history": [
+        {
+          "prior_id": "6ac438f34fee833ae5f9f2cc",
+          "prior_date": "20261006",
+          "prior_item_num": "28",
+          "prior_title": "Ordinance Amending Sections 36-7 and 36-41 of Chapter 36 (Traffic) of the Santa Ana Municipal Code and Adding Division 3 to Article 1 of Chapter 36 Pertaining to Regulations Regarding the Operation of Bicycles Including Electric Bicycles; Authorizing Safekeepi",
+          "relation": "likely follow-up",
+          "text_similarity": 0.913,
+          "shared_topics": [
+            "bicycle",
+            "police"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac438f34fee833ae5f9f2cc"
+        },
+        {
+          "prior_id": "6ae281277298fefd3e3bf198",
+          "prior_date": "20261020",
+          "prior_item_num": "24",
+          "prior_title": "Ordinance Amending Sections 36-7 and 36-41 of Chapter 36 (Traffic) of the Santa Ana Municipal Code and Adding Division 3 to Article 1 of Chapter 36 Pertaining to Regulations Regarding the Operation of Bicycles Including Electric Bicycles; Authorizing Safekeepi",
+          "relation": "likely follow-up",
+          "text_similarity": 0.9,
+          "shared_topics": [
+            "bicycle",
+            "police"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ae281277298fefd3e3bf198"
+        },
+        {
+          "prior_id": "6ac4379d878302ed9befcc51",
+          "prior_date": "20260915",
+          "prior_item_num": "27",
+          "prior_title": "\"27. Ordinance Amending Chapter 36 of the Santa Ana Municipal Code to Add Regulations Regarding the Operation of Electric Bicycles",
+          "relation": "related topic",
+          "text_similarity": 0.346,
+          "shared_topics": [
+            "bicycle"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ac4379d878302ed9befcc51"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab84",
+      "title": "West Hollywood weighs reevaluating license plate reader program",
+      "dek": "Council will consider reviewing the ALPR program and alternative providers, weighing public safety, privacy, data security, and ties to federal immigration enforcement.",
+      "city": "West Hollywood",
+      "county": "LA County",
+      "edition": "Westside",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "2",
+      "status": "scheduled",
+      "topics": [
+        "enforcement",
+        "flock",
+        "replacement",
+        "safety"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab84",
+      "description": "F.2. REEVALUATION OF THE CITY'S AUTOMATED LICENSE PLATE\nREADER (ALPR) PROGRAM AND CONSIDERATION OF\nALTERNATIVE PROVIDERS [D. HANG]:\nSUBJECT: The City Council will consider a proposed reevaluation of the\nCity's Automated License Plate Reader Program, including potential\nalternative providers, to ensure continued alignment with the City's public\nsafety objectives, privacy protections, data security requirements, and\npolicies regarding the sharing of information with federal immigration\nenforcement agencies.\nRECOMMENDATIONS: 1) Consider a comprehensive reevaluation of the\nCity's Automated License Plate Reader (ALPR) Program, including\npotential alternative providers that offer comparable public safety\ncapabilities and maintain appropriate privacy and data security protections\nconsistent with the City’s adopted policy for the use of ALPR data, with\nparticular consideration given to providers that do not have contractual or\nother business relationships with federal immigration enforcement\nagencies; and 2) Consider evaluating the operational and fiscal\nimplications of transitioning to an alternative ALPR provider, including\ncoordination with the Los Angeles County Sheriff's Department,\ntechnology compatibility, contractual obligations, equipment replacement,\nimplementation costs, and impacts on public safety operations.",
+      "grade": 3,
+      "model_score": 0.9186,
+      "history": [
+        {
+          "prior_id": "642b69d47e89c502f8e9eb5e",
+          "prior_date": "20230404",
+          "prior_item_num": "G",
+          "prior_title": "AGREEMENT FOR SERVICES WITH FLOCK GROUP INC. FOR AN AUTOMATED LICENSE PLATE READER (ALPR) CAMERA SUBSCRIPTION [D. RIVAS]: The City Council will consider the approval of an agreement for services with Flock Group Inc. to purchase the subscription for Automated",
+          "relation": "related topic",
+          "text_similarity": 0.219,
+          "shared_topics": [
+            "flock"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/642b69d47e89c502f8e9eb5e"
+        },
+        {
+          "prior_id": "642b69d47e89c502f8e9e7aa",
+          "prior_date": "20230403",
+          "prior_item_num": "G",
+          "prior_title": "AGREEMENT FOR SERVICES WITH FLOCK GROUP INC. FOR AN AUTOMATED LICENSE PLATE         READER          (ALPR)        CAMERA SUBSCRIPTION [D. RIVAS]: The City Council will consider the approval of an agreement for services with Flock Group Inc. to",
+          "relation": "related topic",
+          "text_similarity": 0.219,
+          "shared_topics": [
+            "flock"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/642b69d47e89c502f8e9e7aa"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abaf",
+      "title": "Pomona weighs banning kratom and nitrous oxide sales",
+      "dek": "Council to introduce an ordinance adding city code sections prohibiting sale and distribution of kratom and nitrous oxide products under Chapter 24 health and sanitation rules.",
+      "city": "Pomona",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "33",
+      "status": "scheduled",
+      "topics": [
+        "drug",
+        "ordinance",
+        "prohibition"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abaf",
+      "description": "33. Introduction and First Reading of Ordinance No. 4376 Adding Section 24-2\n(Prohibition on the Sale and Distribution of Kratom Products) and Section 24-3\n(Prohibition of the Sale and Distribution of Nitrous Oxide Products) to Pomona City\nCode Chapter 24 (Health and Sanitation)\nIt is recommended that the City Council introduce, waive further, and give first reading\nto the following ordinance (Attachment No. 1):\nORDINANCE NO. 4376 - AN ORDINANCE OF THE CITY COUNCIL OF THE CITY\nOF POMONA, CALIFORNIA, ADDING SECTION 24-2 (PROHIBITION ON THE\nSALE AND DISTRIBUTION OF KRATOM PRODUCTS) AND SECTION 24-3\n(PROHIBITION ON THE SALE AND DISTRIBUTION OF NITROUS OXIDE\nPRODUCTS) TO POMONA CITY CODE CHAPTER 24 (HEALTH AND\nSANITATION)",
+      "grade": 3,
+      "model_score": 0.9126,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a9d5",
+      "title": "Huntington Beach weighs water shortage response amendments",
+      "dek": "Council to consider introducing Ordinance No. 4352 amending Municipal Code Chapter 14.18 on water shortage contingency response, a change affecting how the city plans for supply shortages.",
+      "city": "Huntington Beach",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "23",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "ordinance",
+        "water"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a9d5",
+      "description": "23. 26-729 Approve for introduction Ordinance No. 4352 amending the\nHuntington Beach Municipal Code Chapter 14.18 relating to Water\nShortage Contingency Response\nRecommended Action:\nApprove for introduction Ordinance No. 4352, “An Ordinance of the City Council of the City\nof Huntington Beach Amending Chapter 14.18 of the Huntington Beach Municipal Code\nRelating to Water Shortage Contingency Response.”\nCOUNCIL MEMBER ITEMS",
+      "grade": 3,
+      "model_score": 0.9055,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abb2",
+      "title": "Pomona weighs tobacco retail license ordinance",
+      "dek": "Council will hear a staff presentation and give first reading to an ordinance adding tobacco retail license rules, including a possible 500- or 1,000-foot buffer from youth-oriented facilities.",
+      "city": "Pomona",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "32",
+      "status": "scheduled",
+      "topics": [
+        "ordinance",
+        "presentation",
+        "retail"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abb2",
+      "description": "32. Introduction and First Reading of Ordinance No. 4375 Adding Article XV (Tobacco\nRetail License) to Pomona City Code Chapter 30 (Licenses, Permits and\nMiscellaneous Regulations) Related to Tobacco Retail License Requirements and\nRegulations\nIt is recommended that the City Council take the following actions:\n1) Receive a staff presentation on proposed tobacco retail license ordinance;\n2) Introduce, waive further, and give first reading to the following ordinance\n(Attachment No. 1); and\nORDINANCE NO. 4375 - AN ORDINANCE OF THE CITY COUNCIL\nOF THE CITY OF POMONA, CALIFORNIA, ADDING ARTICLE XV\n(TOBACCO RETAIL LICENSE) TO POMONA CITY CODE CHAPTER\n30 (LICENSES, PERMITS AND MISCELLANEOUS REGULATIONS)\nRELATED TO TOBACCO RETAIL LICENSE REQUIREMENTS AND\nREGULATIONS\n3) Include establishment of 1,000-foot buffer from Youth-oriented Facilities in\nOrdinance No. 4375; OR\n4) Include establishment of 500-foot buffer from Youth-oriented Facilities in\nOrdinance No. 4375.",
+      "grade": 3,
+      "model_score": 0.9054,
+      "history": [
+        {
+          "prior_id": "6ad2c1083a81869ee6af38b3",
+          "prior_date": "20261019",
+          "prior_item_num": "10",
+          "prior_title": "Discussion and Direction on Proposed Tobacco Retail License Regulations It is recommended that the City Council take the following actions: 1) Receive a staff presentation on proposed tobacco retail license regulations; and 2) Provide feedback and direction fo",
+          "relation": "related topic",
+          "text_similarity": 0.406,
+          "shared_topics": [
+            "retail"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38b3"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a97d",
+      "title": "Fullerton weighs ban on flavored tobacco sales",
+      "dek": "Council to introduce an ordinance prohibiting flavored tobacco sales, adding a tobacco retail license and zoning rules for where tobacco retail is permitted.",
+      "city": "Fullerton",
+      "county": "Orange County",
+      "edition": "North Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "16",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "notice",
+        "ordinance",
+        "permit",
+        "public hearing",
+        "resolution",
+        "retail"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a97d",
+      "description": "16. FULLERTON MUNICIPAL CODE AMENDMENT TO PROHIBIT FLAVORED\nTOBACCO PRODUCTS SALES\nThis amendment would establish regulations to prohibit flavored tobacco sales and add\ntobacco product sales regulations including a tobacco retail license requirement and\nzoning amendments to identify zones permitting tobacco retail sales and zones requiring a\nConditional Use Permit (CUP).\nProposed Motion:\n1. Introduce Ordinance XXXX for first reading by title only and waive further reading of the\nordinance.\nORDINANCE NO. xxXX - AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF\nFULLERTON, CALIFORNIA, AMENDING FULLERTON MUNICIPAL CODE TITLE 3\nREGULATION OF ACTIVITIES AND TITLE 15 ZONING BY ADDING CHAPTER 3.45\nREGULATIONS FOR BUSINESSES SELLING TOBACCO PRODUCTS TO\nPROHIBIT THE SALE OF FLAVORED TOBACCO PRODUCTS AND AMEND\nSECTIONS 15.30.030.1 PERMITTED USES IN THE O-P ZONING DISTRICT,\n15.30.030.2 PERMITTED USES IN THE G-C ZONING DISTRICT, 15.30.030.3\nPERMITTED USES IN the C-3 ZONING DISTRICT 15.30.030.4 PERMITTED USES IN\nTHE C-M ZONING DISTRICT AND TABLE 15.40.020.A\n2. Direct staff to prepare a resolution amending the City Schedule of Fees and Charges\nto establish tobacco retail license registration and renewal fees pursuant to FMC\nSection 3.45.110 and based on cost analysis in this report for adoption at a noticed\npublic hearing.\nREGULAR BUSINESS - None",
+      "grade": 3,
+      "model_score": 0.9051,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa23",
+      "title": "Santa Ana weighs options on license plate reader program",
+      "dek": "Council receives a one-year report on the police ALPR program and considers terminating, suspending, or keeping agreements with Flock Group and Motorola Solutions.",
+      "city": "Santa Ana",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "35",
+      "status": "scheduled",
+      "topics": [
+        "flock",
+        "police",
+        "presentation"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa23",
+      "description": "35. Automated License Plate Reader Program\nDepartment(s): Police Department\nRecommended Action:\n1. Receive a presentation on the Santa Ana Police Department’s implementation of\nan Automated License Plate Reader (ALPR) program and one-year report.\n2. Approve one of the three options below:\nOption A: Direct the City Manager to terminate current agreements with Flock\nGroup, Inc. and Motorola Solutions, Inc. for Automated License Plate Reader\nprogram.\nOption B: Direct the City Manager to suspend current agreements with Flock\nGroup, Inc. and Motorola Solutions, Inc. for Automated License Plate Reader\nprogram.\nOption C: Direct the City Manager to take no action with respect to current\nagreements with Flock Group, Inc. and Motorola Solutions, Inc. for Automated\nLicense Plate Reader program.",
+      "grade": 3,
+      "model_score": 0.8854,
+      "history": [
+        {
+          "prior_id": "68191bf0433a47b75993341f",
+          "prior_date": "20250506",
+          "prior_item_num": "15",
+          "prior_title": "Agreements with Flock Group, Inc. and Motorola Solutions, Inc. for Automated License Plate Recognition Camera Installation and Maintenance Services (Specification No. 25­034) (Non­General Fund) Department(s): Police Department",
+          "relation": "likely follow-up",
+          "text_similarity": 0.284,
+          "shared_topics": [
+            "flock",
+            "police"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/68191bf0433a47b75993341f"
+        },
+        {
+          "prior_id": "64c459fbc3eaac99e455dd56",
+          "prior_date": "20230801",
+          "prior_item_num": "21",
+          "prior_title": "21. Adopt a Resolution for the Automated License Plate Reader Policy. Department(s): Public Works Agency",
+          "relation": "related topic",
+          "text_similarity": 0.391,
+          "shared_topics": [
+            "flock"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/64c459fbc3eaac99e455dd56"
+        },
+        {
+          "prior_id": "67f9aa6e383f122e8887b44b",
+          "prior_date": "20250415",
+          "prior_item_num": "11",
+          "prior_title": "11. Automated License Plate Recognition System Department(s): Police Department",
+          "relation": "related topic",
+          "text_similarity": 0.319,
+          "shared_topics": [
+            "police"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/67f9aa6e383f122e8887b44b"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab85",
+      "title": "West Hollywood weighs extending cannabis tax rebate",
+      "dek": "Council will consider an ordinance extending the temporary 2% cannabis business tax rebate through June 30, 2027, affecting eligible license holders under the municipal code.",
+      "city": "West Hollywood",
+      "county": "LA County",
+      "edition": "Westside",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "6",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "cannabis",
+        "ordinance",
+        "tax"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab85",
+      "description": "B.6. AN ORDINANCE OF THE CITY OF WEST HOLLYWOOD AMENDING\nCHAPTER 3.36 (BUSINESS LICENSE TAX) OF THE WEST\nHOLLYWOOD MUNICIPAL CODE TO EXTEND FOR ONE YEAR A\nTEMPORARY TAX REBATE FOR ALL ELIGIBLE CANNABIS\nBUSINESSES THROUGH JUNE 30, 2027 [W. KAHOLOKULA, A. RUIZ,\nD. RIVAS, A. DURAN, L. BIERY, P. KESPRADIT, L. D’AMBROSIA]:\nSUBJECT: The City Council will consider an Ordinance to extend the\ntemporary cannabis business tax rebate at a rate of 2% to June 30, 2027.\nRECOMMENDATION: Adopt Ordinance No. 26-__________: “AN\nORDINANCE OF THE CITY COUNCIL OF WEST HOLLYWOOD\nAMENDING CHAPTER 3.36 (BUSINESS LICENSE TAX) OF THE WEST\nHOLLYWOOD MUNICIPAL CODE TO EXTEND FOR ONE YEAR A\nTEMPORARY TAX REBATE FOR ELIGIBLE CANNABIS BUSINESSES\nTHROUGH JUNE 30, 2027.”",
+      "grade": 3,
+      "model_score": 0.8754,
+      "history": [
+        {
+          "prior_id": "6ae51a71e88c5fe388caa4a1",
+          "prior_date": "20261102",
+          "prior_item_num": "1",
+          "prior_title": "D.1. AN ORDINANCE OF THE CITY OF WEST HOLLYWOOD AMENDING CHAPTER 3.36 (BUSINESS LICENSE TAX) OF THE WEST HOLLYWOOD MUNICIPAL CODE TO EXTEND FOR ONE YEAR A TEMPORARY TAX REBATE FOR ALL ELIGIBLE CANNABIS BUSINESSES THROUGH JUNE 30, 2027 [W. KAHOLOKULA, A. RUIZ,",
+          "relation": "same matter",
+          "text_similarity": 1.0,
+          "shared_topics": [
+            "cannabis"
+          ],
+          "shared_references": [
+            "ordinance:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ae51a71e88c5fe388caa4a1"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38a1",
+          "prior_date": "20261019",
+          "prior_item_num": "2",
+          "prior_title": "D.2. AN ORDINANCE DEFINING MULTI-PARTNER DOMESTIC RELATIONSHIPS, ESTABLISHING A REGISTRATION PROCESS, AND AMENDING CHAPTERS 17.40 AND 17.52 TO INCLUDE PROTECTIONS FOR PERSONS IN MULTI-PARTNER DOMESTIC RELATIONSHIPS [L. LANGER]: SUBJECT: The City Council will c",
+          "relation": "same matter",
+          "text_similarity": 0.079,
+          "shared_topics": [],
+          "shared_references": [
+            "ordinance:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38a1"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af38a5",
+          "prior_date": "20261019",
+          "prior_item_num": "1",
+          "prior_title": "D.1. AN ORDINANCE OF THE CITY COUNCIL OF THE CITY OF WEST HOLLYWOOD ESTABLISHING LIMITATIONS ON THE USE OF CITY PROPERTY FOR UNAUTHORIZED LAW ENFORCEMENT ACTIVITIES AND PRESERVING CITY PROPERTY FOR CITY PURPOSES AND ADDING CHAPTER 9.10 TO THE WEST HOLLYWOOD MU",
+          "relation": "same matter",
+          "text_similarity": 0.077,
+          "shared_topics": [],
+          "shared_references": [
+            "ordinance:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38a5"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ac25",
+      "title": "El Segundo to adopt SB 580 immigration access policies",
+      "dek": "Council is considering a resolution setting policies on immigration authorities' access to city facilities and demands for information, as required by Senate Bill 580.",
+      "city": "El Segundo",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "4",
+      "status": "scheduled",
+      "topics": [
+        "enforcement",
+        "resolution",
+        "senate bill"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ac25",
+      "description": "4. Adoption of Policies Regarding Access to City Facilities and Disclosure of\nInformation by Immigration Authorities Required Pursuant to Senate Bill\n580 (Govt. Code § 12532.5)\nRecommendation -\n1. Adopt a Resolution approving proposed policies of the City of El\nSegundo relating to Immigration Authorities’ Access to State and Local\nAgency Facilities and Physical Spaces and Immigration Enforcement\nDemands for Information.\n2. Alternatively, discuss and take other action related to this item.",
+      "grade": 3,
+      "model_score": 0.8712,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abba",
+      "title": "Baldwin Park weighs workplace AI use policy",
+      "dek": "Council is asked to approve a policy governing artificial intelligence use in the workplace, setting rules for how the city adopts the technology.",
+      "city": "Baldwin Park",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "18",
+      "status": "scheduled",
+      "topics": [
+        "artificial intelligence"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abba",
+      "description": "18. Establishment of Policy for Artificial Intelligence (AI) Use in the Workplace\nIt is recommended that the City Council approve this Policy for AI Use.",
+      "grade": 3,
+      "model_score": 0.8462,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab2e",
+      "title": "LA County weighs new artificial intelligence policy",
+      "dek": "The Board is considering a policy setting standards, responsibilities, and governance requirements for safe, ethical, transparent, and effective use of AI technologies within the County.",
+      "city": "Los Angeles",
+      "county": "LA County",
+      "edition": "LA County",
+      "meeting_type": "LA County Board",
+      "date": "20261117",
+      "item_num": "9",
+      "status": "scheduled",
+      "topics": [
+        "artificial intelligence"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab2e",
+      "description": "9. Approve New Board Policy No. 6.106 - Artificial Intelligence Policy\nRecommendation: Approve a proposed Artificial Intelligence (AI) Policy, which\nestablishes standards, responsibilities, and governance requirements for the\nsafe, ethical, transparent, and effective use of AI technologies within the\nCounty. (NOTE: The Chief Information Officer recommends approval of this\nitem.) (Continued from the meetings of 10-6-26 and 11-10-26) (26-6060)\nRevised Board Letter",
+      "grade": 3,
+      "model_score": 0.8233,
+      "history": [
+        {
+          "prior_id": "6af3a30014adc822fa72a77a",
+          "prior_date": "20261110",
+          "prior_item_num": "24",
+          "prior_title": "Approve New Board Policy No. 6.106 - Artificial Intelligence Policy",
+          "relation": "likely follow-up",
+          "text_similarity": 0.815,
+          "shared_topics": [
+            "artificial intelligence"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6af3a30014adc822fa72a77a"
+        },
+        {
+          "prior_id": "648798972dce80d28e0b2463",
+          "prior_date": "20230612",
+          "prior_item_num": "1",
+          "prior_title": "(1) Presentation by Darius Tahir, KFF Health News Correspondent based in Washington D.C., who reports on health technology, will discuss the use of artificial intelligence (AI) in the doctor’s office; and possible Commission action.",
+          "relation": "related topic",
+          "text_similarity": 0.369,
+          "shared_topics": [
+            "artificial intelligence"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/648798972dce80d28e0b2463"
+        },
+        {
+          "prior_id": "663a9b41a4dc863e6cd169ff",
+          "prior_date": "20240507",
+          "prior_item_num": "9",
+          "prior_title": "Development of Los Angeles County’s Artificial Intelligence Policy Framework",
+          "relation": "related topic",
+          "text_similarity": 0.338,
+          "shared_topics": [
+            "artificial intelligence"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/663a9b41a4dc863e6cd169ff"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab51",
+      "title": "Long Beach adopts medical debt reporting ordinance for hospitals",
+      "dek": "The ordinance adds Section 5.96 to the municipal code, requiring general acute care hospitals in the city to report medical debt data and financial assistance information.",
+      "city": "Long Beach",
+      "county": "LA County",
+      "edition": "Long Beach",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "34",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "housing",
+        "ordinance"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab51",
+      "description": "34. 26-56584 Recommendation to declare ordinance adding Section 5.96 to the Long Beach\nMunicipal Code to establish a Medical Debt Data and Financial Assistance\nReporting Ordinance applicable to general acute care hospitals operating within\nthe City of Long Beach; read and adopted as read. (Citywide)\nOffice or Department: Health and Human Services\nSuggested Action: Approve recommendation.\nHEARING REMINDER\nTuesday, December 1, 2026 - Hearing for Consideration of a Zoning Code Amendment and Local\nCoastal Program Amendment for changes to the Zoning Regulations for the Omnibus Housing\nOrdinance. (Citywide)\nANNOUNCEMENTS",
+      "grade": 3,
+      "model_score": 0.8076,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab96",
+      "title": "Pomona weighs Olympic projects purchasing waiver and Metro funds",
+      "dek": "Council considers an urgency ordinance waiving purchasing and bidding rules for 2028 Games-related projects, plus $1.26 million in Metro funds and a sole-source design contract.",
+      "city": "Pomona",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "39",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "ordinance",
+        "olympic",
+        "professional service agreement",
+        "public hearing",
+        "resolution",
+        "transportation",
+        "urgency"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab96",
+      "description": "39. Adopt an Uncodified Urgency Ordinance Concerning Temporary Waiver of City’s\nPurchasing and Bidding Requirements for 2028 Olympic and Paralympic\nGames-Related Projects; Adopt a Resolution Accepting and Appropriating Metro\nFunding for “Legacy Olympics Project FLM Pedestrian Bus Improvements - North\nStation Arrow at Fulton,” FD428 | CC2590 | PRJ-00007 and Approve a Sole Source\nProfessional Services Agreement with HR Green Pacific, Inc. for Design, Construction\nManagement, and Inspection Services for First/Last Mile and Multimodal\nImprovements at and around the Pomona North A-Line Station\nIt is recommended that City Council take the following actions:\n1) Conduct a public hearing, receive public testimony, and adopt the following\nordinance:\nORDINANCE NO. 4379 - AN UNCODIFIED URGENCY ORDINANCE OF THE\nCITY COUNCIL OF THE CITY OF POMONA, CALIFORNIA, CONCERNING\nTEMPORARY WAIVER OF THE CITY’S PURCHASING AND BIDDING\nREQUIREMENTS FOR 2028 OLYMPIC AND PARALYMPIC\nGAMES-RELATED PROJECTS\n2) Adopt the following Resolution:\nRESOLUTION NO. 2026-133 - A RESOLUTION OF THE CITY COUNCIL OF\nTHE CITY OF POMONA, CALIFORNIA, AMENDING THE FY 2026-27\nCAPITAL IMPROVEMENT PROGRAM (CIP) BUDGET BY ACCEPTING,\nINCREASING REVENUE ESTIMATES, AND APPROPRIATING $1,256,801\nIN METRO GAMES MOBILITY EXECUTIVES (GME) FIRST/LAST MILE\n(FLM) FUNDS TO “LEGACY OLYMPICS PROJECT FLM PEDESTRIAN BUS\nIMPROVEMENTS - NORTH STATION ARROW AT FULTON,” FD428 |\nCC2590 | RC179 | PRJ-00007 FOR FIRST/LAST MILE AND MULTIMODAL\nIMPROVEMENTS AT AND AROUND THE POMONA NORTH A-LINE\nSTATION AND FAIRPLEX;\n3) Approve a Sole Source Professional Services Agreement with HR Green\nPacific, Inc. (HR Green) in an amount of $638,830 for design, construction\nmanagement, and inspection services associated with FLM and multimodal\nimprovements at and around the Pomona North A-Line Station and Fairplex;\n4) Authorize the City Manager to execute the agreement with HR Green and any\nsubsequent amendments, or related documents necessary to complete the\nproject within the available project funding, subject to approval as to form by\nthe City Attorney; and\n5) Authorize the City Manager to execute the agreement with Los Angeles County\nMetropolitan Transportation Authority (Metro) and any subsequent\namendments, or related documents necessary to complete the project within\nthe available project funding, subject to approval as to form by the City\nAttorney.",
+      "grade": 3,
+      "model_score": 0.8036,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab0b",
+      "title": "LA County backs federal film and TV production tax credit",
+      "dek": "Supervisors consider directing legislative staff to support federal bills creating a production tax credit to boost domestic filming and entertainment jobs alongside state incentives.",
+      "city": "Los Angeles",
+      "county": "LA County",
+      "edition": "LA County",
+      "meeting_type": "LA County Board",
+      "date": "20261117",
+      "item_num": "6",
+      "status": "scheduled",
+      "topics": [
+        "film",
+        "legislative",
+        "tax"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab0b",
+      "description": "6. Supporting Film and Television Production and Los Angeles County’s\nEntertainment Workforce\nRecommendation as submitted by Supervisor Horvath: Direct the Chief\nExecutive Officer, through its Legislative Affairs and Intergovernmental Relations\nBranch, to support H.R. 10582 and S. 5552, the Motion Picture, Television, and\nEntertainment Revitalization Act, and similar measures that would establish a\nFederal film and television production tax credit to incentivize domestic\nproduction, protect and create American entertainment jobs, and complement\nState production incentive programs. (26-6780)",
+      "grade": 3,
+      "model_score": 0.7932,
+      "history": [
+        {
+          "prior_id": "67257575ed8f5d04e412c4b0",
+          "prior_date": "20241106",
+          "prior_item_num": "5",
+          "prior_title": "Support for Governor Gavin Newsom’s Expansion of the California Film and Television Tax Credit Program",
+          "relation": "likely follow-up",
+          "text_similarity": 0.382,
+          "shared_topics": [
+            "film",
+            "legislative"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/67257575ed8f5d04e412c4b0"
+        },
+        {
+          "prior_id": "64bb1ed15983b4ad119eae3e",
+          "prior_date": "20230725",
+          "prior_item_num": "4",
+          "prior_title": "Supporting Workers Impacted by the Ongoing Entertainment Industry Strikes",
+          "relation": "likely follow-up",
+          "text_similarity": 0.339,
+          "shared_topics": [
+            "film",
+            "legislative"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/64bb1ed15983b4ad119eae3e"
+        },
+        {
+          "prior_id": "6463eab026bcb0a2c572ca58",
+          "prior_date": "20230516",
+          "prior_item_num": "22",
+          "prior_title": "Support the Extension of the California Film and TV Tax Credit",
+          "relation": "likely follow-up",
+          "text_similarity": 0.307,
+          "shared_topics": [
+            "film",
+            "legislative"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6463eab026bcb0a2c572ca58"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab71",
+      "title": "West Hollywood to formalize updated rent stabilization valuation guidelines",
+      "dek": "Council will consider a resolution codifying its November 2 approval of revised valuation guidelines and amendments to Rent Stabilization Regulation 60041.1.",
+      "city": "West Hollywood",
+      "county": "LA County",
+      "edition": "Westside",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "8",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "rent",
+        "resolution"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab71",
+      "description": "B.8. ADOPTION OF RESOLUTION FORMALIZING APPROVAL OF\nUPDATED RENT STABILIZATION VALUATION GUIDELINES AND\nAMENDMENTS TO REGULATION 60041.1 [D. RIVAS, L. ROLLINS]:\nSUBJECT: The City Council will consider adopting a Resolution to\nformalize its November 2, 2026, approval of updates to the Rent\nStabilization Valuation Guidelines and related amendments to Rent\nStabilization Regulation 60041.1.\nRECOMMENDATION: Adopt Resolution No. 26-_________: “A\nRESOLUTION OF THE CITY COUNCIL OF THE CITY OF WEST\nHOLLYWOOD APPROVING REVISED RENT STABILIZATION\nVALUATION GUIDELINES AND AMENDMENTS TO RENT\nSTABILIZATION REGULATION 60041.1.”",
+      "grade": 3,
+      "model_score": 0.6745,
+      "history": [
+        {
+          "prior_id": "6ad2c1083a81869ee6af38a0",
+          "prior_date": "20261019",
+          "prior_item_num": "3",
+          "prior_title": "C.3. USER FEE STUDY AND PROPOSED FEE RESOLUTION FOR FISCAL YEAR 2026-2027 [W. KAHOLOKULA, A. RUIZ]: SUBJECT: The City Council will hold a public hearing to receive testimony and consider adopting a resolution establishing fees and charges for City",
+          "relation": "same matter",
+          "text_similarity": 0.066,
+          "shared_topics": [],
+          "shared_references": [
+            "resolution:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af38a0"
+        },
+        {
+          "prior_id": "6ad2c1083a81869ee6af389e",
+          "prior_date": "20261019",
+          "prior_item_num": "2",
+          "prior_title": "C.2. GENERAL PLAN AMENDMENT: OPEN SPACE ELEMENT UPDATE [N. MARICICH, J. ALKIRE, F. CONTRERAS, T. FARRIS, E. ROTMAN]: SUBJECT: The City Council will consider adopting a General Plan Amendment updating and renaming the Parks and Recreation Element as",
+          "relation": "same matter",
+          "text_similarity": 0.057,
+          "shared_topics": [],
+          "shared_references": [
+            "resolution:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ad2c1083a81869ee6af389e"
+        },
+        {
+          "prior_id": "6ae51a71e88c5fe388caa4a5",
+          "prior_date": "20261102",
+          "prior_item_num": "13",
+          "prior_title": "B.13. ACCEPT AN EASEMENT AND RIGHT OF WAY FOR PUBLIC STREET AND SIDEWALK PURPOSES ALONG THE OGDEN DRIVE FRONTAGE OF THE EMILION CAPITAL REO, LLC DEVELOPMENT PROJECT AT 1008 OGDEN DRIVE [H. COLLINS, J. GILMOUR]: SUBJECT: The City Council will consider accepting",
+          "relation": "same matter",
+          "text_similarity": 0.044,
+          "shared_topics": [],
+          "shared_references": [
+            "resolution:26"
+          ],
+          "source_url": "https://www.policyedge.net/item/6ae51a71e88c5fe388caa4a5"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab4c",
+      "title": "Monterey Park to adopt water charge adjustment ordinance",
+      "dek": "Council considers amending municipal code sections to authorize water charge adjustments for good cause, following a second reading waiver.",
+      "city": "Monterey Park",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261118",
+      "item_num": "C",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "ordinance",
+        "public hearing"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab4c",
+      "description": "10.C. Waive further reading and adopt an Ordinance Amending Monterey Park Municipal\nCode Section 14.12.030 and Adding Section 14.18.085 to Authorize Water Charge\nAdjustments for Good Cause\nIt is recommended that the City Council consider:\n1. Waiving the second reading and adopting the proposed Ordinance; and\n2. Taking such additional, related, action that may be desirable.\n11. Public Hearing",
+      "grade": 3,
+      "model_score": 0.6435,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab7b",
+      "title": "West Hollywood weighs promoting film screenings and small festivals",
+      "dek": "Council will consider marketing, organizer collaboration, and grant support to boost film events, with initiatives referred to a future budget and work plan process.",
+      "city": "West Hollywood",
+      "county": "LA County",
+      "edition": "Westside",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "4",
+      "status": "scheduled",
+      "topics": [
+        "art",
+        "festival",
+        "film",
+        "sponsorship"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab7b",
+      "description": "F.4. PROMOTING WEST HOLLYWOOD AS A DESTINATION FOR FILM\nSCREENINGS AND SMALL FESTIVALS [J. HEILMAN]:\nSUBJECT: The City Council will consider initiatives to further promote\nWest Hollywood as a destination for film screenings and small film\nfestivals, including opportunities to enhance marketing, encourage\ncollaboration among event organizers, and support economic\ndevelopment and cultural enrichment, for potential consideration during a\nfuture budget and departmental work plan development process.\nRECOMMENDATIONS: 1) Consider expanding efforts to promote the City\nof West Hollywood as a premier destination for film screenings and small\nfilm festivals, including events supported through City arts grants and co-\nsponsorships, as well as privately organized events; 2) Consider\nopportunities to enhance City support for the coordination, promotion, and\nmarketing of film screenings and festivals to encourage economic\ndevelopment, increase regional and international visibility, and enrich the\nCity's cultural offerings; 3) Explore opportunities to foster collaboration\namong film screening and festival organizers, including potential\npartnerships and joint initiatives that could increase attendance, visibility,\nand community impact; and 4) Refer the proposed initiatives for\nconsideration during the next budget and departmental work plan\ndevelopment process, including an evaluation of potential partnerships,\nfunding opportunities, and available staff resources.",
+      "grade": 3,
+      "model_score": 0.6372,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a9db",
+      "title": "Huntington Beach weighs flood permit relief and help desk",
+      "dek": "Council members propose a flood protection help desk, permit fee relief, emergency notice-first approvals, and Coastal Commission pre-approval of flood measures for affected residents.",
+      "city": "Huntington Beach",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "24",
+      "status": "scheduled",
+      "topics": [
+        "emergency",
+        "notice",
+        "permit",
+        "repair"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a9db",
+      "description": "24. 26-951 Item submitted by Councilman Williams, Councilman Gruel, and\nMayor Pro Tem Twining - Flood Protection Help Desk, Permit Relief\nand Coastal Commission Pre-Approval for Residents\nRecommended Action:\nA) Direct the City Manager to establish a Flood Protection Help Desk that serves as a\nsingle point of contact for residents of Sunset Beach, Huntington Harbour and other\naffected areas to:\n(1) Answer flood-protection questions and help residents identify which permits are\nneeded and which agency issues them (City or California Coastal Commission); and\n(2) Coordinate sandbag assistance for senior citizens, residents with disabilities and\nothers unable to do the work themselves, including filling, delivery and placement, building\non the City's existing CERT sandbag delivery program and using City staff, CERT and\ncommunity volunteers as appropriate, with staff to report back on any liability or staffing\nconsiderations for placement on private property.\nB) Direct the City Manager to research and report back to the City Council by the next\nregularly scheduled City Council meeting on options to waive, reduce or partially refund\nCity permit fees for residential flood-protection and flood-repair work, including fiscal\nimpact and any legal considerations.\nC) Direct the City Manager to explore requesting that the California Coastal Commission\nwaive or reduce its permit fees for residential flood-protection work in Huntington Beach.\nD) Direct the City Manager to explore a \"notice now, permit later\" process under the City's\nemergency authority, allowing residents to begin temporary or urgent flood-protection work\nwithin the City's permit jurisdiction after notifying the City, and to obtain any required City\npermits afterward, and to report back to the City Council by the next regularly scheduled\nCity Council meeting, including any limits required by the Coastal Act, the California\nBuilding Code and the National Flood Insurance Program.\nE) Direct the City Manager to explore requesting that the California Coastal Commission\npre-approve a menu of flood-protection measures that residents may undertake, including\nbut not limited to raising seawall and bulkhead caps, raising dock pilings and docks,\nrepairing existing bulkheads, installing flood barriers and backflow valves, placing\ntemporary sandbags or water-filled barriers, and any other measures staff deems\nappropriate, and to report back to the City Council by the next regularly scheduled City\nCouncil meeting with a recommended menu and a proposed request to the Commission.",
+      "grade": 3,
+      "model_score": 0.4251,
+      "history": [
+        {
+          "prior_id": "6ae91ec8ec816ec273e03628",
+          "prior_date": "20261103",
+          "prior_item_num": "14",
+          "prior_title": "26-924 Independence Day Celebration - Request for Proposals (RFP) Review and Development",
+          "relation": "likely follow-up",
+          "text_similarity": 0.945,
+          "shared_topics": [
+            "emergency"
+          ],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ae91ec8ec816ec273e03628"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa4a",
+      "title": "Rancho Palos Verdes to receive SCE power outage status report",
+      "dek": "Council will consider receiving an SCE update on outage frequency and long-term mitigation measures in the Crownview, Rolling Hills Riviera, and Grandview Estates neighborhoods.",
+      "city": "Rancho Palos Verdes",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "2",
+      "status": "scheduled",
+      "topics": [],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa4a",
+      "description": "2. Consider receiving a status report from Southern California Edison regarding\npower outages and mitigation measures in certain City neighborhoods.\n(Irantzu) (15 mins)\nRecommendation: 1) Receive and file an update status report from Southern\nCalifornia Edison (SCE) on the frequency of power outages and long-term\nmeasures to mitigate frequent and prolonged power outages in the\nCrownview, Rolling Hills Riviera, and Grandview Estates neighborhoods.\nAgenda Report",
+      "grade": 3,
+      "model_score": 0.4199,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a9bf",
+      "title": "Anaheim to ratify OC River Walk grant applications",
+      "dek": "Council will consider ratifying grant applications to USDOT and SCAG for the OC River Walk Project, accepting funding, amending the budget, and determining CEQA exemptions.",
+      "city": "Anaheim",
+      "county": "Orange County",
+      "edition": "North Orange County",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "15",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "resolution",
+        "transportation"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a9bf",
+      "description": "15. RESOLUTION NO._____________ A RESOLUTION OF THE CITY COUNCIL OF THE CITY\nOF ANAHEIM ratifying and approving the actions of the Director of Community Services, or\ndesignee, in submitting an application for grant funds to the U.S. Department of Transportation for\nthe OC River Walk Project, authorizing the acceptance of such funding on behalf of the City and\namending the budget accordingly and determining that these actions are exempt from the\nCalifornia Environmental Quality Act (CEQA) pursuant to Guideline Section 15306 of Title 14 of\nthe California Code of Regulations (grant funds in the amount of $5,066,500).\nRESOLUTION NO._____________ A RESOLUTION OF THE CITY COUNCIL OF THE CITY\nOF ANAHEIM ratifying and approving the actions of the Director of Community Services, or\ndesignee, in submitting an application for grant funds to the Southern California Association of\nGovernments for the OC River Walk Project, authorizing the acceptance of such funding on\nbehalf of the City and amending the budget accordingly and determining that these actions are\nexempt from the California Environmental Quality Act (CEQA) pursuant to Guideline Section\n15306 of Title 14 of the California Code of Regulations [grant funds in the amount of $7,000,000].",
+      "grade": 3,
+      "model_score": 0.3288,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72abc2",
+      "title": "Baldwin Park weighs $258,701 surveillance system for Barnes Park",
+      "dek": "Council is asked to approve purchasing and installing a new surveillance system through Access Tech Security via piggyback procurement, plus budget amendments to fund it.",
+      "city": "Baldwin Park",
+      "county": "LA County",
+      "edition": "San Gabriel Valley",
+      "meeting_type": "City Council",
+      "date": "20261116",
+      "item_num": "8",
+      "status": "scheduled",
+      "topics": [
+        "amendment",
+        "purchase"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72abc2",
+      "description": "8. Purchase and Installation of a New Surveillance System at Barnes Park Through Access Tech\nSecurity\nIt is recommended that the City Council:\n1. Approve the purchase and installation of a new surveillance system at Barnes Park in the\namount of $258,701.62 through Access Tech Security, utilizing a piggyback procurement\nmethod based on an existing competitively awarded contract; and\n2. Authorize the City Manager, or designee, to execute the necessary agreements and related\ndocuments to complete the purchase and installation of the surveillance system; and\n3. Authorize the Director of Finance to appropriate funds and make necessary amendments to the\nbudget.",
+      "grade": 3,
+      "model_score": 0.2647,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a99d",
+      "title": "San Juan Capistrano backs federal recognition of Acjachemen Nation",
+      "dek": "The council considers a letter supporting federal acknowledgement of the Juaneño Band of Mission Indians, Acjachemen Nation, a status affecting tribal recognition.",
+      "city": "San Juan Capistrano",
+      "county": "Orange County",
+      "edition": "South Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "1",
+      "status": "scheduled",
+      "topics": [],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a99d",
+      "description": "1. Letter Supporting Federal Acknowledgement of the Juaneño Band of Mission\nIndians, Acjachemen Nation (910.60)",
+      "grade": 3,
+      "model_score": 0.2472,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72aa6c",
+      "title": "Carson council to hear library presentation on street racing workshop",
+      "dek": "The Carson Community Library will present on a street racing educational workshop, giving the council and residents information on the issue.",
+      "city": "Carson",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "7",
+      "status": "scheduled",
+      "topics": [
+        "presentation"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72aa6c",
+      "description": "7. PRESENTATION FROM CARSON COMMUNITY LIBRARY ON STREET RACING EDUCATIONAL WORKSHOP",
+      "grade": 3,
+      "model_score": 0.246,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6afb8bd314adc822fa72ae3e",
+      "title": "Inglewood considers ADA grievance procedure resolution",
+      "dek": "Council weighs adopting a procedure for resolving ADA Title II grievances and authorizing a city ADA coordinator to handle compliance and complaints.",
+      "city": "Inglewood",
+      "county": "LA County",
+      "edition": "South Bay",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "17",
+      "status": "scheduled",
+      "topics": [
+        "resolution"
+      ],
+      "source_url": "https://www.policyedge.net/item/6afb8bd314adc822fa72ae3e",
+      "description": "17. PUBLIC WORKS DEPARTMENT\nStaff report recommending the Mayor and Council Members adopt a resolution approving an\nADA Grievance Procedure for prompt and equitable resolution of grievances arising under\nTitle II of the Americans with Disabilities Act (ADA).\nRecommendation:\n1. Adopt resolution; and\n2. Authorize the City Manager to serve as, or designate a City employee to serve\nas, the ADA Coordinator, responsible for coordinating the City’s compliance\nwith the ADA and investigating ADA-related complaints.\nDocuments:\n17.PDF",
+      "grade": 3,
+      "model_score": 0.1989,
+      "history": [
+        {
+          "prior_id": "6ae281317298fefd3e3bf4e4",
+          "prior_date": "20261027",
+          "prior_item_num": "11",
+          "prior_title": "PUBLIC WORKS DEPARTMENT Staff report recommending the Mayor and Council Members adopt a resolution approving an ADA Grievance Procedure for prompt and equitable resolution of grievances arising under Title II of the Americans with Disabilities Act (ADA).",
+          "relation": "possible text match",
+          "text_similarity": 0.946,
+          "shared_topics": [],
+          "shared_references": [],
+          "source_url": "https://www.policyedge.net/item/6ae281317298fefd3e3bf4e4"
+        }
+      ],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72a9c9",
+      "title": "Huntington Beach to receive update on high tide preparedness",
+      "dek": "Council hears a status report on the city's readiness for anticipated high tides, relevant to coastal flooding and emergency planning.",
+      "city": "Huntington Beach",
+      "county": "Orange County",
+      "edition": "Central Orange County",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "11",
+      "status": "scheduled",
+      "topics": [],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72a9c9",
+      "description": "11. 26-978 Update on Preparedness Efforts for Anticipated High Tides\nCITY TREASURER'S REPORT",
+      "grade": 3,
+      "model_score": 0.1528,
+      "history": [],
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab10",
+      "title": "LA County weighs expanded housing, fast-track supports for transition-age youth",
+      "dek": "Supervisors consider feasibility reports on expanding Project HopeBridge, right-sizing THP+ beds, and piloting a Fast Pass for foster youth at risk of homelessness.",
+      "city": "Los Angeles",
+      "county": "LA County",
+      "edition": "LA County",
+      "meeting_type": "LA County Board",
+      "date": "20261117",
+      "item_num": "7",
+      "status": "scheduled",
+      "topics": [
+        "data",
+        "emergency",
+        "feasibility",
+        "homeless",
+        "housing",
+        "program"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab10",
+      "description": "7. Exploring Housing Strategies and Expanded Supports for Transition-Age\nYouth (TAY)\nRecommendation as submitted by Supervisor Horvath: Instruct the Interim\nDirector of Children and Family Services (DCFS) to report back in writing in\n120 days as follows:\nExplore the feasibility of expanding Project HopeBridge or a similar\nmodel beyond Service Planning Area (SPA) 6, with a plan for a phased\nimplementation to the SPA with the next highest number of unhoused\nTransition-Age Youth (TAY). This should include a discussion of possible\nfunding sources, including the Los Angeles County Development\nAuthority’s (LACDA) Permanent Local Housing Allocation funding, any\ncapacity needs, and a realistic timeline to offer this successful program\nto additional young people. This report should also include feedback from\nyoung people, including their insights into what makes the model\nappealing.\nIn collaboration with the Chief Executive Officer (CEO), the Director of\nInternal Services Department (ISD), and County Counsel, explore how to\nright-size the Transitional Housing Program-Plus (THP+) option for\nformer foster youth, including those who are pregnant and parenting.\nThis should include an examination of the number of beds actually\nneeded in this program and a revision of the contracting process and\ncontracts to the extent legally permissible and in line with state\nrequirements to increase flexibility and accessibility for providers. Should\nthe Department identify the need for additional THP+ beds, DCFS should\nwork with the CEO to identify funding sources and work with the provider\ncommunity to identify existing and new providers. The revised contracting\nprocess should identify opportunities to increase flexibility and\naccessibility for providers and reduce the timeline it takes to execute a\ncontract consistent with applicable legal requirements. DCFS should\nconsult with the CEO and ISD, as well as integrate existing feedback\nfrom providers and from various crosswalk exercises into this process, to\nreexamine which requirements go above and beyond what is required by\nthe state and whether modifications are appropriate. The report back to\nthe Board must include their findings, planned next steps, and timeline for\nimplementation.\nDirect the Office of Child, Youth, and Family Well-Being (OCYFW) to report\nback in writing in 60 days as follows:\nIn collaboration with the Chief Information Officer (CIO), CEO, County\nCounsel and the Directors of Mental Health (DMH), DCFS, Homeless\nServices and Housing (HSH), Parks and Recreation (Parks), Public\nHealth (DPH), Economic Opportunity (DEO), and Youth Development\n(DYD) with a plan to develop and implement a pilot creating a “Fast Pass”\nprioritization process to prioritize navigation support for foster youth\nthrough age 26 who are at risk of or are experiencing homelessness,\nparticularly those pregnant and/or parenting, for County administered\nand/or funded services and supports, where legally and regulatorily\npermissible. This pilot should focus on the programs funded and/or\nadministered by DMH, DPH, HSH, DYD, DEO, and Parks. Once the\nreport back has been submitted, the pilot should be implemented.\nThe pilot implementation strategy should include a focus on:\nEstablishing and/or strengthening cross-systems navigation\nand referral processes, including establishing clear points\nof contact and strengthening “warm handoff” practices to\nsupport continuity of care. This should also include building\nfeedback loops with young people and being responsive to\nyouth needs, such as after-hours supports.\nThis may include community-based care\ncoordination models similar to those already\nimplemented by DYD.\nThis should also include setting expectations around\nreferral times and include a mechanism for\nself-referral for young people who may not currently\nbe connected to a system.\nDeveloping trauma-informed methods to identify youth and\nyoung people not directly referred by a department. This\nshould include establishing a secure verification process\nwith DCFS to confirm current/former foster youth status,\nwhere necessary, without stigmatizing the young person.\nLeveraging existing County data-sharing initiatives, such as\nthe Community Information Exchange, the Countywide\nInformation Hub, and consent-based data sharing tools to\nadvance Fast Pass implementation goals, including\nconsistent identification across systems. This should\ninclude coordinating with HSH to ensure alignment with\nongoing youth homelessness system work to avoid creating\na parallel pathway disconnected from existing homeless\nservices infrastructure.\nStrategies and metrics to track pilot outcomes, including\nreferral times, youth experience, services needed and\nwhether the pilot helps young people secure supports\nfaster.\nBefore implementing a Fast Pass process for any specific\nprogram attached to a particular funding stream, law, or\nregulation, departments should work with County Counsel to\nensure that doing so is legally permissible.\nInstruct the following Directors to report back as follows:\nHSH, in partnership with OCYFW, DCFS, DMH, the Director of Public\nSocial Services (DPSS), LACDA, and the Director of the Justice, Care,\nand Opportunities Department, complete a mapping of the TAY Housing\nContinuum of Care. This analysis should include a summary of\nsystem-wide resources, eligibility requirements, referral access, entry\npoints, opportunities for case conferencing, funding streams attached to\neach particular resource, and how County Departments could be better\nconnecting and aligning efforts to support TAY. This work should include\nthe perspective of the community-based organizations that do this work.\nA discussion of this analysis should be included in the quarterly HSH\nupdates to the Board\nCEO and CIO to report back in 30 days on the status of their work to\nimprove data sharing and support care coordination while ensuring that\nindividuals maintain control over their information. The report should\ninclude updates and implementation timelines for the following and\nidentification of any barriers:\nStrengthening consent-based information sharing;\nStandardizing authorization forms that allow youth and young\nadults to consent to the sharing of health and social services\ninformation across participating departments and providers;\nPlan for continuing to support young people who chose not to\nconsent to data sharing;\nThe development of an electronic consent management system\nthat will clarify what information can be shared, with whom, and\nunder what conditions; and\nIntegration of referral-tracking mechanisms.\nThe Director of HSH to work with the Los Angeles County Affordable\nHousing Solutions Agency (LACAHSA) to explore how to align services,\nresources and supports for TAY, and report back in writing in 30 days on\nthose efforts.\nThe Director of DPSS to report back in 60 days on the following:\nEstimated cost of implementing a “fast pass” system through any\nof the DPSS access points;\nThe feasibility of having Linkages GAIN Social Workers, or\nanother appropriate County classification, connect former foster\nyouth or youth exiting foster care to DPSS services. If this is\ndetermined to not be feasible, identify alternative strategies for\nconnecting former youth to DPSS services;\nOpportunities for DPSS to enhance its role in helping former foster\nyouth access benefits and services, including expanding\ntrauma-informed and cross-system training for staff; strengthening\npartnerships with community-based organizations; improving\ncoordination with housing and workforce programs; and exploring\nenhancements to existing business processes to reduce\nprocedural barriers. In this report, DPSS should include details\nabout each of these opportunities and identify any potential\nbarriers to implementation, including any associated funding\nneeds; and\nEstimated costs of expanding the Springboard Guaranteed Income\nProgram for General Relief TAYs, which supports housing needs,\nbeyond their current 400 slots, in consultation with CEO-Poverty\nAlleviation Initiative.\nThe CEO to report back in writing as a part of the FY 2027-28\nrecommended budget with sources of ongoing funding for the\nDepartment of Youth Development’s “My Life, My Way” program for\nthree years in the amount of $2,000,000 annually for a total of\n$6,000,000 beginning in the FY 2027-28 budget.\nInstruct the Director of Youth Development (DYD), in collaboration with HSH, to\nmove forward with launching the “My Life, My Way Program” described in their\nMay 18, 2026 report back so that it can be implemented as soon as funding is\nidentified. This three-year demonstration project should be focused on young\npeople ages 21-26 who are former foster youth not receiving housing services\nfrom HSH and no longer connected to a social worker for case management\nsupport. This program should be designed to align with HSH’s TAY work to\nensure that we are leveraging all available resources to support young people\nwith foster care history.\nInstruct the Director of Mental Health (DMH) to report back in 60 days with the\nfollowing:\nA proposal to prioritize foster youth and recent former foster youth for\nTAY designated Interim Housing Program (IHP) beds, in consultation\nwith DCFS. This proposal should include all legal and programmatic\nrequirements and limitations, the proposed definition of former foster\nyouth, best practices and trauma informed questioning about former\nfoster youth status, how foster youth status would be collected, a timeline\nfor implementation as soon as possible and the possibility of\nincorporating the data element into the DMH IHP system;\nHow current and former foster youth in DMH’s housing program,\nincluding the Enhanced Emergency Shelter Program (EESP), are\nconnected to the broader youth housing continuum of care; and\nA plan to coordinate among Full-Service Partnership (FSP) providers\nand Youth Access Center providers at the regional level to ensure\nfacilitation of referrals and connection to the FSP program, coordination\nof care and crisis response when services are medically necessary. This\nreport should also include a plan to assign DMH directly operated or\ncontracted staff to co-locate Youth Access Centers to assess youth\nparticipants for care and to facilitate direct connection to mental health\nservices. (26-6781)\nMotion by Supervisor Horvath (Updates Following Cluster)",
+      "grade": 2,
+      "model_score": 0.9817,
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab24",
+      "title": "LA County weighs continuing ten local emergency declarations",
+      "dek": "The Board considers extending emergencies covering homelessness, wildfires, storms, El Niño, immigration enforcement, and juvenile hall closure, affecting county powers and resources.",
+      "city": "Los Angeles",
+      "county": "LA County",
+      "edition": "LA County",
+      "meeting_type": "LA County Board",
+      "date": "20261117",
+      "item_num": "1",
+      "status": "scheduled",
+      "topics": [
+        "el nino",
+        "enforcement",
+        "homeless",
+        "proclamation",
+        "safety"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab24",
+      "description": "A-1. Continue local emergencies as a result of the following: (a) Discovery of an\ninfestation of fruit flies, as proclaimed on May 10, 1990; (b) Conditions of\nextreme peril to the safety of persons exist on the basis of pervasive and\npernicious homelessness in Los Angeles County, as proclaimed and ratified by\nthe Board on January 10, 2023; (c) Conditions of extreme peril to the safety of\npersons and property exist as a result of the Bridge Fire in the County\nbeginning on September 8, 2024, as proclaimed on September 10, 2024 and\nratified by the Board on September 17, 2024; (d) Conditions of disaster or\nextreme peril to the safety of persons and property within the territorial limits of\nthe County exist at Los Padrinos Juvenile Hall caused and/or exacerbated by\nthe Board of State and Community Corrections’ order to immediately shutter\nLos Padrinos Juvenile Hall, the only available juvenile hall in the County,\nbeginning on December 12, 2024, as proclaimed and ratified by the Board on\nDecember 17, 2024; (e) Conditions of disaster or extreme peril to the safety of\npersons and property exist as a result of the January 2025 Windstorm and\nCritical Fire Events in the County, beginning on January 7, 2025, as\nproclaimed on January 7, 2025 and ratified by the Board on January 14, 2025;\n(f) Conditions of disaster and/or of extreme peril to the safety of persons and\nproperty due to the Federal immigration enforcement actions in the County\nbeginning June 6, 2025, as proclaimed and ratified by the Board on October\n14, 2025; (g) Conditions of disaster or of extreme peril to the safety of persons\nand property on the basis of the November 2025 storm in the County beginning\nNovember 13, 2025, as proclaimed by the Board on November 21, 2025 and\nratified by the Board on November 25, 2025; (h) Conditions of disaster or of\nextreme peril to the safety of persons and property on the basis of the Late\nDecember Winter Storm in the County beginning December 23, 2025, as\nproclaimed by the Board on December 24, 2025 and ratified by the Board on\nDecember 31, 2025; (i) Conditions of disaster or of extreme peril to the safety\nof persons and property of the Los Palos (Boyle Heights Commercial Building\nFire) incident in the County beginning June 17, 2026, as proclaimed by the\nBoard on June 20, 2026 and ratified by the Board on June 23, 2026; and (j)\nConditions of disaster or of extreme peril to the safety of persons and property\non the basis of the 2026-27 El Niño Event which are or are likely to be beyond\nthe control of the services, personnel, equipment, and facilities of the County,\nand require the combined forces of the other political subdivisions to prepare\nfor and combat, as proclaimed by the Board on September 23, 2026 and\nratified by the Board on September 29, 2026. (A-1)",
+      "grade": 2,
+      "model_score": 0.9616,
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ab2c",
+      "title": "LA County Board weighs actions on homeless emergency",
+      "dek": "Supervisors discuss next steps on the county's homelessness crisis, first proclaimed a local emergency in January 2023, and what actions may follow.",
+      "city": "Los Angeles",
+      "county": "LA County",
+      "edition": "LA County",
+      "meeting_type": "LA County Board",
+      "date": "20261117",
+      "item_num": "4",
+      "status": "scheduled",
+      "topics": [
+        "emergency",
+        "homeless",
+        "proclamation"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ab2c",
+      "description": "A-4. Discussion and consideration of necessary actions relating to the County’s\nhomeless crisis, as requested at the Board meeting of May 17, 2016, and\nproclaimed as a local emergency on January 10, 2023. (A-11)",
+      "grade": 2,
+      "model_score": 0.8528,
+      "headline_source": "llm"
+    },
+    {
+      "id": "6af7b58f14adc822fa72ac03",
+      "title": "Vernon weighs ending Palos Warehouse Fire emergency",
+      "dek": "Council to consider Resolution No. 2026-042 terminating the local emergency declared over the Palos Warehouse Fire.",
+      "city": "Vernon",
+      "county": "LA County",
+      "edition": "Gateway / Southeast LA",
+      "meeting_type": "City Council",
+      "date": "20261117",
+      "item_num": "7",
+      "status": "scheduled",
+      "topics": [
+        "emergency",
+        "proclamation",
+        "resolution"
+      ],
+      "source_url": "https://www.policyedge.net/item/6af7b58f14adc822fa72ac03",
+      "description": "7. Ending State of Local Emergency\nRecommendation:\nAdopt Resolution No. 2026-042, Proclaiming the Termination of a Local Emergency due to the\nPalos Warehouse Fire.",
+      "grade": 2,
+      "model_score": 0.7533,
+      "headline_source": "llm"
+    }
+  ]
+}

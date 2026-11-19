@@ -13,10 +13,15 @@ import bcrypt
 from datetime import date, datetime, timedelta
 import os
 import re
+import json
 import logging
 import math
 import time
 import threading
+from pathlib import Path
+
+from story_topics import build_topic_groups
+from related_items import find_previous_items, find_recent_grade3_items
 from collections import Counter, defaultdict, deque
 from flask_mail import Mail
 from stripe_service import init as stripe_init, create_checkout_session, handle_webhook, get_user_stripe_customer, validate_registration
@@ -54,6 +59,116 @@ app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
 mongo = PyMongo(app)
 mail = Mail(app)
 csrf = CSRFProtect(app)
+
+# Weekly story JSON written by NewsWorthy - the front page reads this file
+# instead of running a second Mongo query.
+STORY_DIR = Path(app.root_path) / "static" / "data" / "stories"
+GRADE3_STORY_CACHE_SECONDS = 5 * 60
+_grade3_story_cache = {"cached_at": 0, "stories": []}
+
+
+def load_story_for_item(item_id):
+    """Return the weekly CityByte record for an item, if one exists."""
+    index_path = STORY_DIR / "index.json"
+    if not index_path.exists():
+        return None
+    try:
+        index = json.loads(index_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    for week in reversed(index.get("weeks", [])):
+        story_path = STORY_DIR / f"{week}.json"
+        if not story_path.exists():
+            continue
+        try:
+            stories = json.loads(story_path.read_text(encoding="utf-8")).get("stories", [])
+        except (OSError, json.JSONDecodeError):
+            continue
+        for story in stories:
+            if str(story.get("id")) == str(item_id):
+                return story
+    return None
+
+
+def load_latest_stories():
+    """Return (week, stories, stories_by_edition) from the story JSON."""
+    index_path = STORY_DIR / "index.json"
+    if not index_path.exists():
+        return None, [], {}, []
+    week = json.loads(index_path.read_text(encoding="utf-8")).get("latest") or ""
+    story_path = STORY_DIR / f"{week}.json"
+    if not week or not story_path.exists():
+        return week or None, [], {}, []
+    stories = json.loads(story_path.read_text(encoding="utf-8")).get("stories", [])
+    by_edition = {}
+    for story in stories:
+        by_edition.setdefault(story.get("edition") or "Other", []).append(story)
+    topic_groups = build_topic_groups(stories)
+    return week, stories, by_edition, topic_groups
+
+
+def load_grade3_stories():
+    """Return all curated grade-3 stories from the local weekly story archive."""
+    now = time.time()
+    if now - _grade3_story_cache["cached_at"] < GRADE3_STORY_CACHE_SECONDS:
+        return _grade3_story_cache["stories"]
+
+    index_path = STORY_DIR / "index.json"
+    if not index_path.exists():
+        return []
+    try:
+        weeks = json.loads(index_path.read_text(encoding="utf-8")).get("weeks", [])
+    except (OSError, json.JSONDecodeError):
+        return []
+
+    stories = []
+    for week in weeks:
+        story_path = STORY_DIR / f"{week}.json"
+        if not story_path.exists():
+            continue
+        try:
+            week_stories = json.loads(
+                story_path.read_text(encoding="utf-8")
+            ).get("stories", [])
+        except (OSError, json.JSONDecodeError):
+            continue
+        stories.extend(
+            story for story in week_stories if story.get("grade") == 3
+        )
+
+    _grade3_story_cache.update({"cached_at": now, "stories": stories})
+    return stories
+
+
+def load_recent_grade3_items(collection, city, exclude_item_id=None, limit=3):
+    """Return a city's most recent grade-3 agenda items."""
+    results_by_id = {}
+
+    for story in load_grade3_stories():
+        if story.get("city") != city:
+            continue
+        story_id = str(story.get("id", ""))
+        if not story_id or story_id == str(exclude_item_id):
+            continue
+        results_by_id[story_id] = {
+            "id": story_id,
+            "date": story.get("date", ""),
+            "item_num": story.get("item_num", ""),
+            "meeting_type": story.get("meeting_type", ""),
+            "title": story.get("title") or "Untitled agenda item",
+        }
+
+    for result in find_recent_grade3_items(
+        collection, city, exclude_item_id=exclude_item_id, limit=20
+    ):
+        results_by_id.setdefault(result["id"], result)
+
+    return sorted(
+        results_by_id.values(),
+        key=lambda item: (str(item.get("date", "")), str(item.get("id", ""))),
+        reverse=True,
+    )[:limit]
+
 
 oauth = OAuth(app)
 google = oauth.register(
@@ -203,16 +318,8 @@ def httpsroute():
 
 @app.route('/index', methods=['GET', 'POST'])
 def index():
-    form = chartForm()
-
     table_start = int((date.today() - timedelta(days=7)).strftime("%Y%m%d"))
     table_end = int((date.today() + timedelta(days=7)).strftime("%Y%m%d"))
-
-    if request.method == 'POST' and request.form.get('chartSearch', '').strip():
-        search_term = request.form['chartSearch'].strip()
-        chosen = search_term
-    else:
-        chosen = 'cannabis'
 
     # TABLES: no chosen word, just the recent date window
     table_query = {
@@ -235,48 +342,19 @@ def index():
 
     initial_cities = dict(list(city_agendas.items())[:6])
 
-    # MAP: chosen word only
-    map_query = {
-        '$and': [
-            {"MeetingType": {'$regex': "City Council", '$options': 'i'}},
-            {'Date': {'$gte': table_start, '$lte': table_end}},
-            {'Description': {'$nin': ["", None]}},
-            {'Description': {'$regex': re.escape(chosen), '$options': 'i'}},
-            {"Description": {'$not': {'$regex': "(minute|warrant)", '$options': 'i'}}}
-        ]
-    }
-    map_results = list(mongo.db.Agenda.find(map_query).sort('Date', -1))
-
-    folium_agendas = {}
-    cities_matched = []
-
-    for item in map_results:
-        city = item.get('City') or ''
-        if not city:
-            continue
-
-        if city not in folium_agendas:
-            folium_agendas[city] = {"agendas": []}
-        folium_agendas[city]["agendas"].append(to_table_agenda(item))
-
-        if chosen.lower() in (item.get('Description') or '').lower():
-            cities_matched.append(city)
-
-    city_issue_counts = Counter(cities_matched)
-    geo_info = fetch_geo_info(mongo, city_issue_counts)
-    folium_map = create_folium_map(geo_info, folium_agendas)
-    num_agenda_items = sum(len(data["agendas"]) for data in folium_agendas.values())
-    num_cities = len(set(cities_matched))
+    # WEEKLY STORIES: read the JSON written by NewsWorthy
+    story_week, weekly_stories, stories_by_edition, topic_groups = load_latest_stories()
+    story_cities = len({s.get("city") for s in weekly_stories})
 
     return render_template(
         'index.html',
-        folium_map=folium_map._repr_html_(),
-        num_agenda_items=num_agenda_items,
-        num_cities=num_cities,
-        form=form,
+        weekly_stories=weekly_stories,
+        stories_by_edition=stories_by_edition,
+        topic_groups=topic_groups,
+        story_week=story_week,
+        story_cities=story_cities,
         city_agendas=initial_cities,
         title="California City Council Agendas | PolicyEdge",
-        chosen=chosen
     )
 
 @app.route('/search')
@@ -924,19 +1002,32 @@ def agenda_item(item_id):
         abort(404)
 
     city = item.get("City", "") or ""
-    agendas = list(mongo.db.Agenda.find({"City": city}).sort("Date", -1).limit(20))
-    city_agendas = {
-        city: {
-            'agendas': [to_table_agenda(a) for a in agendas]
-        }
-    }
+    item_view = to_item_dict(item)
+    item_view['description'] = (
+        item_view.get('description') or ''
+    ).replace('\\n', '\n')
+    story = load_story_for_item(item_id)
+    related_items, county_related = find_previous_items(
+        mongo.db.Agenda, item, story=story, limit=4
+    )
+    recent_grade3_items = load_recent_grade3_items(
+        mongo.db.Agenda, city, exclude_item_id=item_id
+    )
+    page_title = (
+        f"{story.get('title')} | PolicyEdge" if story and story.get('title')
+        else f"{item_view['city']} Agenda Item {item_view['num']} | PolicyEdge"
+    )
 
     return render_template(
         'agenda_item.html',
-        item=to_item_dict(item),
+        item=item_view,
+        story=story,
+        related_items=related_items,
+        county_related=county_related,
+        recent_grade3_items=recent_grade3_items,
         city_slug=slugify(city),
         meeting_date=fmt_date_yyyy_mm_dd(item.get("Date")),
-        city_agendas=city_agendas
+        title=page_title
     )
 
 

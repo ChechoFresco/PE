@@ -28,6 +28,42 @@ def load_unsubscribe_token(secret_key, token, max_age_days=365):
 def to_table_agenda(doc):
     """Convert a Mongo Agenda doc into the uppercase dict shape templates expect."""
     doc_id = str(doc.get("_id", "")) if doc else ""
+    description = (doc.get("Description", "") if doc else "") or ""
+    description_lines = [
+        " ".join(line.split())
+        for line in description.replace("\\n", "\n").splitlines()
+        if line.strip()
+    ]
+    first_line = description_lines[0] if description_lines else ""
+    number_match = re.match(
+        r"^(\d+(?:\.\d+)*(?:\.[A-Za-z])?[A-Za-z]?\.?)\s+",
+        first_line,
+    )
+
+    order_match = re.match(
+        r"^(\d+(?:\.\d+)*)(?:\.([A-Za-z]))?\.?\s+",
+        first_line,
+    )
+    if order_match:
+        order_numbers = tuple(int(part) for part in order_match.group(1).split("."))
+        order_letter = (order_match.group(2) or "").upper()
+        sort_order = (
+            0,
+            order_numbers,
+            ord(order_letter) if order_letter else 0,
+            "",
+        )
+    else:
+        fallback_numbers = tuple(
+            int(part) for part in re.findall(r"\d+", str(doc.get("Num", "")))
+        )
+        sort_order = (
+            1,
+            fallback_numbers,
+            0,
+            str(doc.get("Num", "")).lower(),
+        )
+
     return {
         "ID": doc_id,
         "_id": doc_id,
@@ -35,9 +71,15 @@ def to_table_agenda(doc):
         "City": doc.get("City", ""),
         "Date": doc.get("Date", ""),
         "Num": doc.get("Num", ""),
+        "ItemNumber": (
+            number_match.group(1).rstrip(".")
+            if number_match else doc.get("Num", "")
+        ),
+        "SortOrder": sort_order,
         "MeetingType": doc.get("MeetingType", ""),
         "ItemType": doc.get("ItemType", ""),
-        "Description": doc.get("Description", ""),
+        "Description": description,
+        "DescriptionLines": description_lines or ["Untitled agenda item"],
     }
 
 
