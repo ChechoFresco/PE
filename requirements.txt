@@ -18,7 +18,7 @@ cffi==2.1.1
 charset-normalizer==3.5.2
 click==8.5.0
 cryptography==50.0.0
-dnspython==2.9.1
+dnspython==2.9.2
 folium==0.20.0
 gunicorn==26.2.0
 idna==3.20
