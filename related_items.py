@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import math
 import re
+import time
+from collections import OrderedDict
 
 from bson import ObjectId
 
@@ -31,6 +33,17 @@ REFERENCE_RE = re.compile(
     r"\s*(?:no\.?\s*)?([a-z0-9]{1,10}(?:[./-][a-z0-9]{1,10})+|[a-z]?\d{2,8})\b",
     re.IGNORECASE,
 )
+
+CANDIDATE_LIMIT = 80
+DATE_WINDOW_DAYS = 1825  # ~5 years
+CANDIDATE_PROJECTION = {
+    "Description": 1, "Date": 1, "Num": 1, "City": 1,
+    "County": 1, "MeetingType": 1,
+}
+
+_CACHE = OrderedDict()
+_CACHE_TTL = 3600
+_CACHE_MAX = 1000
 
 
 def normalize(text):
@@ -110,25 +123,32 @@ def search_terms(item, story=None):
     return terms[:14]
 
 
-def _query(collection, item, terms, *, same_city):
-    if not terms:
-        return []
+def _query(collection, item, terms=None, *, same_city):
+    """Fetch a small, indexed candidate set (no description scans).
+
+    Relevance is decided later by _rank(); the database only narrows by
+    city/county and a bounded date window so queries stay fast.
+    """
+    date = int(item.get("Date") or 0)
     query = {
-        "Date": {"$lt": item.get("Date")},
+        "Date": {"$lt": date, "$gte": date - DATE_WINDOW_DAYS},
         "_id": {"$ne": item.get("_id")},
         "Description": {"$nin": ["", None]},
-        "$or": [
-            {"Description": {"$regex": re.escape(term), "$options": "i"}}
-            for term in terms
-        ],
     }
-    if item.get("County"):
-        query["County"] = item.get("County")
     if same_city:
+        if not item.get("City"):
+            return []
         query["City"] = item.get("City")
-    elif item.get("City"):
-        query["City"] = {"$ne": item.get("City")}
-    return list(collection.find(query).sort("Date", -1).limit(160))
+    else:
+        if item.get("County"):
+            query["County"] = item.get("County")
+        if item.get("City"):
+            query["City"] = {"$ne": item.get("City")}
+    return list(
+        collection.find(query, CANDIDATE_PROJECTION)
+        .sort("Date", -1)
+        .limit(CANDIDATE_LIMIT)
+    )
 
 
 def _rank(item, candidates, terms, topic_terms, limit):
@@ -179,8 +199,36 @@ def _rank(item, candidates, terms, topic_terms, limit):
     return found[:limit]
 
 
+def _cache_key(item, story):
+    return (str(item.get("_id") or ""), str((story or {}).get("id") or ""))
+
+
+def _cache_get(key):
+    entry = _CACHE.get(key)
+    if not entry:
+        return None
+    stored_at, value = entry
+    if time.time() - stored_at > _CACHE_TTL:
+        _CACHE.pop(key, None)
+        return None
+    _CACHE.move_to_end(key)
+    return value
+
+
+def _cache_set(key, value):
+    _CACHE[key] = (time.time(), value)
+    _CACHE.move_to_end(key)
+    while len(_CACHE) > _CACHE_MAX:
+        _CACHE.popitem(last=False)
+
+
 def find_previous_items(collection, item, story=None, limit=4):
     """Return same-city and same-county prior matches, with curated history first."""
+    key = _cache_key(item, story)
+    cached = _cache_get(key)
+    if cached is not None:
+        return cached
+
     topic_terms = _topic_terms(item, story)
     terms = search_terms(item, story)
     city_candidates = _query(collection, item, terms, same_city=True)
@@ -206,4 +254,6 @@ def find_previous_items(collection, item, story=None, limit=4):
         )
         if candidate["prior_id"] not in seen
     ][:limit]
-    return city_related, county_related
+    result = (city_related, county_related)
+    _cache_set(key, result)
+    return result
