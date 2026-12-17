@@ -60,15 +60,119 @@ mongo = PyMongo(app)
 mail = Mail(app)
 csrf = CSRFProtect(app)
 
-# Weekly story JSON written by NewsWorthy - the front page reads this file
-# instead of running a second Mongo query.
+# NewsWorthy writes editorial story fields onto the existing Agenda documents
+# as a nested `story` overlay. The static JSON directory is retained only as a
+# fallback for local/pre-import environments.
 STORY_DIR = Path(app.root_path) / "static" / "data" / "stories"
+STORY_CACHE_SECONDS = 60
 GRADE3_STORY_CACHE_SECONDS = 5 * 60
 _grade3_story_cache = {"cached_at": 0, "stories": []}
+_latest_story_cache = {"cached_at": 0, "value": (None, [], {}, [])}
 
 
-def load_story_for_item(item_id):
-    """Return the weekly CityByte record for an item, if one exists."""
+def story_from_agenda_doc(doc):
+    """Convert an Agenda document carrying a nested `story` overlay."""
+    if not isinstance(doc, dict):
+        return None
+    overlay = doc.get("story")
+    if not isinstance(overlay, dict) or overlay.get("published") is not True:
+        return None
+    week = str(overlay.get("week") or "").strip()
+    try:
+        grade = int(doc.get("newsworthiness"))
+    except (TypeError, ValueError):
+        return None
+    if not week or grade < 2:
+        return None
+
+    oid = str(doc.get("_id") or "")
+    if not oid:
+        return None
+    try:
+        model_score = float(doc.get("ml_score") or 0)
+    except (TypeError, ValueError):
+        model_score = 0.0
+
+    description = (doc.get("Description") or "").replace("\\n", "\n").strip()
+    topics = [
+        str(topic).strip()
+        for topic in (overlay.get("topics") or [])
+        if str(topic).strip()
+    ]
+    return {
+        "id": oid,
+        "title": overlay.get("title") or "",
+        "dek": overlay.get("dek") or "",
+        "city": doc.get("City") or "",
+        "county": doc.get("County") or "",
+        "edition": overlay.get("edition") or "Other",
+        "meeting_type": doc.get("MeetingType") or "",
+        "date": str(doc.get("Date") or ""),
+        "item_num": str(doc.get("Num") or ""),
+        "status": overlay.get("status") or "scheduled",
+        "topics": topics,
+        "source_url": f"https://www.policyedge.net/item/{oid}",
+        "description": description,
+        "grade": grade,
+        "model_score": model_score,
+        "history": overlay.get("history") or [],
+        "headline_source": overlay.get("headline_source") or "auto",
+        "week": week,
+    }
+
+
+def _mongo_story_overlays_exist():
+    """True when the collection has been given the new story overlay."""
+    doc = mongo.db.Agenda.find_one(
+        {"story.week": {"$exists": True}}, {"_id": 1}
+    )
+    return doc is not None
+
+
+def _latest_stories_from_mongo():
+    """Return (week, story records) from published overlays, or None."""
+    latest = mongo.db.Agenda.find_one(
+        {
+            "story.published": True,
+            "newsworthiness": {"$gte": 2},
+        },
+        {"story.week": 1},
+        sort=[("story.week", -1)],
+    )
+    if not latest:
+        return None
+    week = str((latest.get("story") or {}).get("week") or "").strip()
+    if not week:
+        return None
+    docs = (
+        mongo.db.Agenda.find(
+            {
+                "story.week": week,
+                "story.published": True,
+                "newsworthiness": {"$gte": 2},
+            }
+        )
+        .sort([("newsworthiness", -1), ("ml_score", -1), ("_id", 1)])
+    )
+    stories = [
+        story
+        for story in (story_from_agenda_doc(doc) for doc in docs)
+        if story is not None
+    ]
+    if not stories:
+        return None
+    stories.sort(
+        key=lambda story: (
+            -story.get("grade", 0),
+            -story.get("model_score", 0),
+            str(story.get("id", "")),
+        )
+    )
+    return week, stories
+
+
+def _static_story_for_item(item_id):
+    """Return a legacy static-JSON story record, if one exists."""
     index_path = STORY_DIR / "index.json"
     if not index_path.exists():
         return None
@@ -90,8 +194,23 @@ def load_story_for_item(item_id):
     return None
 
 
-def load_latest_stories():
-    """Return (week, stories, stories_by_edition) from the story JSON."""
+def load_story_for_item(item_id, item=None):
+    """Return the weekly CityByte record for an item, if one exists."""
+    doc = item
+    if doc is None:
+        try:
+            doc = mongo.db.Agenda.find_one({"_id": ObjectId(item_id)})
+        except Exception:
+            doc = None
+    if isinstance(doc, dict) and isinstance(doc.get("story"), dict):
+        # Mongo is authoritative once an overlay exists, even if it is not
+        # currently published or no longer meets the CityByte threshold.
+        return story_from_agenda_doc(doc)
+    return _static_story_for_item(item_id)
+
+
+def _static_latest_stories():
+    """Legacy static-JSON fallback used until overlays are imported."""
     index_path = STORY_DIR / "index.json"
     if not index_path.exists():
         return None, [], {}, []
@@ -107,11 +226,66 @@ def load_latest_stories():
     return week, stories, by_edition, topic_groups
 
 
+def load_latest_stories():
+    """Return (week, stories, stories_by_edition, topic_groups).
+
+    Published `story` overlays on the Agenda collection are the source of
+    truth. Static JSON is only a fallback before the first overlay import.
+    """
+    now = time.time()
+    if now - _latest_story_cache["cached_at"] < STORY_CACHE_SECONDS:
+        return _latest_story_cache["value"]
+
+    try:
+        if _mongo_story_overlays_exist():
+            mongo_stories = _latest_stories_from_mongo()
+            if mongo_stories:
+                week, stories = mongo_stories
+            else:
+                week, stories = None, []
+            by_edition = {}
+            for story in stories:
+                by_edition.setdefault(
+                    story.get("edition") or "Other", []
+                ).append(story)
+            result = (week, stories, by_edition, build_topic_groups(stories))
+            _latest_story_cache.update({"cached_at": now, "value": result})
+            return result
+    except Exception as exc:
+        app.logger.warning(
+            "Mongo story overlay lookup failed; using static fallback: %s", exc
+        )
+
+    result = _static_latest_stories()
+    _latest_story_cache.update({"cached_at": now, "value": result})
+    return result
+
+
 def load_grade3_stories():
-    """Return all curated grade-3 stories from the local weekly story archive."""
+    """Return all published grade-3 stories from Mongo or static fallback."""
     now = time.time()
     if now - _grade3_story_cache["cached_at"] < GRADE3_STORY_CACHE_SECONDS:
         return _grade3_story_cache["stories"]
+
+    try:
+        if _mongo_story_overlays_exist():
+            docs = mongo.db.Agenda.find(
+                {
+                    "story.published": True,
+                    "newsworthiness": 3,
+                }
+            )
+            stories = [
+                story
+                for story in (story_from_agenda_doc(doc) for doc in docs)
+                if story is not None
+            ]
+            _grade3_story_cache.update({"cached_at": now, "stories": stories})
+            return stories
+    except Exception as exc:
+        app.logger.warning(
+            "Mongo grade-3 story lookup failed; using static fallback: %s", exc
+        )
 
     index_path = STORY_DIR / "index.json"
     if not index_path.exists():
@@ -342,7 +516,7 @@ def index():
 
     initial_cities = dict(list(city_agendas.items())[:6])
 
-    # WEEKLY STORIES: read the JSON written by NewsWorthy
+    # WEEKLY STORIES: published editorial overlays from Mongo (static fallback)
     story_week, weekly_stories, stories_by_edition, topic_groups = load_latest_stories()
     story_cities = len({s.get("city") for s in weekly_stories})
 
@@ -1006,7 +1180,7 @@ def agenda_item(item_id):
     item_view['description'] = (
         item_view.get('description') or ''
     ).replace('\\n', '\n')
-    story = load_story_for_item(item_id)
+    story = load_story_for_item(item_id, item=item)
     related_items, county_related = find_previous_items(
         mongo.db.Agenda, item, story=story, limit=4
     )
